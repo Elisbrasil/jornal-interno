@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ZINE JUK — Edição #01</title>
+  <title>ZINE JUK — Edição #02</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -604,6 +604,30 @@
         aspect-ratio: 16 / 9;
       }
     }
+  
+    .note h4 a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .note h4 a:hover {
+      color: var(--gold);
+    }
+
+    a.thumb {
+      display: block;
+    }
+
+    .mural-texto {
+      margin: 16px 0 0;
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: #4b5164;
+    }
+
+    .mural-texto b {
+      color: var(--navy-deep);
+    }
   </style>
 </head>
 
@@ -612,7 +636,7 @@
 
     <div class="strip">
       <span>Circulação interna · Juk Cattani</span>
-      <span class="gold">Edição #01 — Setembro / 2026</span>
+      <span class="gold">Edição #02 — Outubro / 2026</span>
       <span><a href="edicoes/01/index.html" style="color:inherit">Edição anterior: #01</a></span>
     </div>
 
@@ -622,7 +646,7 @@
       <div class="masthead-meta">
         <h1>O jornal de quem faz a Juk</h1>
         <p>Voz do time, bastidores com prova, conquistas fora da própria função e as novidades do ecossistema
-          Cattani. Esta é a nossa primeira edição.</p>
+          Cattani. Esta é a nossa segunda edição.</p>
       </div>
     </header>
 
@@ -634,8 +658,7 @@
       <a href="edicao.html#ai-tu-veio">Aí Tu Veio</a>
       <a href="edicao.html#movimento">Movimento Juk</a>
       <a href="edicao.html#a-juk-ouviu">A Juk Ouviu</a>
-      <a href="edicao.html#informe">Informe Juk</a>
-      <a href="edicao.html#cattaverso">Cattaverso</a>
+      <a href="edicao.html#elogios">Elogios do Mês</a>
       <a href="edicao.html#aniversariantes">Aniversariantes</a>
     </nav>
 
@@ -643,48 +666,45 @@
       <main class="main">
         <div class="kicker">Voz do Time</div>
         <a class="lead-link" href="materia.html">
-          <h2 class="lead-title">Um cliente, muitas necessidades: a tese do ecossistema Juk Cattani</h2>
+          <h2 class="lead-title">Por que alguém escolheria você?</h2>
         </a>
-        <p class="standfirst">Quem está com a gente há algum tempo já ouviu a palavra "ecossistema" em reuniões,
-          apresentações e planejamentos. Nesta edição, o diretor de operações explica o que ela significa na
-          prática, como as seis frentes do grupo se conectam e por que essa tese orienta tantas das nossas
-          decisões.</p>
-        <p class="byline">Por Eduardo Matzenbacher, Diretor de Operações · 6 min de leitura</p>
+        <p class="standfirst">Posicionamento é a resposta para uma pergunta que todo mundo enfrenta, mesmo sem
+          perceber. No treinamento de outubro, o fundador contou como a Juk nasceu de uma bandeira fincada onde ninguém
+          estava e propôs ao time três perguntas para encontrar a sua.</p>
+        <p class="byline">Por Guilherme Cattani, fundador · 4 min de leitura</p>
 
         <figure class="photo">
-          <img src="imagens/ecossistema.webp" alt="Eduardo Matzenbacher, diretor de operações da Juk Cattani" onerror="this.style.display='none'">
-          <figcaption>Eduardo Matzenbacher, diretor de operações da Juk Cattani.</figcaption>
+          <img src="imagens/treinamento-guilherme.webp" alt="Guilherme Cattani no treinamento de outubro" onerror="this.style.display='none'">
+          <figcaption>Guilherme Cattani no treinamento de outubro, sobre posicionamento.</figcaption>
         </figure>
 
         <div class="hr"></div>
 
         <div class="cols">
           <article class="col">
-            <div class="thumb" style="background-image:url('imagens/podio-do-mes.webp'); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #fdf9f0"></div>
+            <a class="thumb" href="noticia-juk-after.html" style="background-image:url('imagens/juk-after.webp'); background-position: center 35%" aria-label="Juk After"></a>
             <div class="kicker">Prova de Bastidor</div>
-            <h3>O que os números contam sobre o trabalho que ninguém vê</h3>
-            <p>Agosto fechou com 42 feedbacks recebidos pela CIC, 31,3% a mais que julho. Foram 34 elogios,
-              espalhados por 14 profissionais diferentes — e a liderança do mês trocou de mãos pela terceira vez
-              seguida.</p>
-            <a class="more" href="edicao.html#prova-de-bastidor">Ler matéria</a>
+            <h3>Juk After: o problema não espera o horário comercial</h3>
+            <p>Plantão de noites e fins de semana atende o lead na hora em que ele chama. Em pouco mais de um mês,
+              vieram duas assessorias e um pacote de documentos.</p>
+            <a class="more" href="noticia-juk-after.html">Ler matéria</a>
           </article>
 
           <article class="col">
-            <div class="thumb b" style="background-image:url('imagens/squad-ia.webp')"></div>
-            <div class="kicker">Collab do Mês</div>
-            <h3>Squad de IA começa a construir o Cérebro da Juk</h3>
-            <p>Sob a condução de Tammy Silva dos Santos, o novo squad quer reunir num só lugar os documentos que
-              padronizam como a Juk trabalha. A alimentação começou pelo Marketing e termina no Jurídico.</p>
-            <a class="more" href="edicao.html#collab">Ler matéria</a>
-          </article>
-
-          <article class="col">
-            <div class="thumb c" style="background-image:url('imagens/comercial.webp')"></div>
+            <a class="thumb b" href="noticia-assessoria-ativa.html" style="background-image:url('imagens/assessoria-ativa.webp'); background-position: center 52%" aria-label="Assessoria Ativa"></a>
             <div class="kicker">Aí Tu Veio</div>
-            <h3>Comercial registra terceiro mês seguido de recorde de vendas</h3>
-            <p>"Temos uma equipe engajada, com apetite ao desafio e humildade intelectual para receber ajustes e
-              feedbacks", diz Gabriel Bellini, coordenador de Relações com o Mercado.</p>
-            <a class="more" href="edicao.html#ai-tu-veio">Ler matéria</a>
+            <h3>Advogados chegam ao primeiro contato já sabendo com quem vão falar</h3>
+            <p>A Assessoria Ativa, conduzida por Janaína Amorim, passou a enviar aos núcleos um resumo de cada
+              cliente novo.</p>
+            <a class="more" href="noticia-assessoria-ativa.html">Ler matéria</a>
+          </article>
+
+          <article class="col">
+            <a class="thumb c" href="noticia-denuncia-arquivada.html" style="background-image:url('imagens/denuncia-arquivada.webp'); background-position: 68% 40%" aria-label="Denúncia arquivada"></a>
+            <div class="kicker">Movimento Juk</div>
+            <h3>Contrato bem-feito, denúncia arquivada</h3>
+            <p>Uma cláusula escrita desde o início levou o CRO a acolher integralmente a defesa do Núcleo Home.</p>
+            <a class="more" href="noticia-denuncia-arquivada.html">Ler matéria</a>
           </article>
         </div>
 
@@ -693,116 +713,83 @@
         <div class="strip-notes">
           <div class="note">
             <div class="kicker">Movimento Juk</div>
-            <h4>Equipe Home ajudou sonho a se tornar realidade</h4>
-            <p>Elogio de uma cliente pela agilidade na produção de um contrato que a clínica firmou com uma atriz
-              global. Reconhecimento a Joanna Holthausen e ao time Home.</p>
+            <h4><a href="noticia-caixa-volta-a-respirar.html">Quando o caixa volta a respirar graças à Juk</a></h4>
+            <p>Contratos revistos, mutirão de cobrança e sentenças procedentes devolveram fôlego financeiro a um dos clientes mais importantes do escritório.</p>
           </div>
           <div class="note">
             <div class="kicker">Movimento Juk</div>
-            <h4>Do Digisac ao TCC: as dúvidas dos clientes viraram pesquisa jurídica</h4>
-            <p>Jana Amorim concluiu o Direito com um TCC sobre responsabilidade civil do biomédico esteta, tema
-              que encontrou no atendimento diário na Juk.</p>
+            <h4><a href="noticia-outubro-rosa.html">Outubro Rosa leva conversa sobre prevenção para dentro da Juk</a></h4>
+            <p>Cerca de 40 colaboradores acompanharam a palestra das voluntárias da Rede Feminina de Combate ao Câncer de Balneário Camboriú.</p>
           </div>
           <div class="note">
             <div class="kicker">A Juk Ouviu</div>
-            <h4>Ouvidoria do Catta encurta a escuta com o big boss</h4>
-            <p>Resposta à pesquisa de clima, o canal vai direto para a caixa de e-mails do Guilherme — sem
-              intermediário, com ou sem identificação.</p>
+            <h4><a href="noticia-mapa-da-jornada.html">Mapa da jornada do cliente orienta melhorias na Assessoria Ativa</a></h4>
+            <p>50 pontos de contato mapeados e 21 oportunidades de melhoria. Nove viraram metas do trimestre, e quatro já foram concluídas.</p>
           </div>
           <div class="note">
-            <div class="kicker">A Juk Ouviu</div>
-            <h4>O elogio vai circular na Juk</h4>
-            <p>Proposta de Tammy Silva dos Santos e Tatiana de Melo Cotrim: o quadro dos elogios de clientes passa
-              a sair no fim de cada mês, e os da semana já circulam nos grupos às sextas.</p>
-          </div>
-          <div class="note">
-            <div class="kicker">Informe Juk</div>
-            <h4>Bruna Thamires assume a Coordenação Administrativa, Financeira e de Gestão de Pessoas</h4>
-            <p>Nas primeiras semanas, a prioridade foi conhecer equipes, rotinas e processos antes de propor
-              qualquer mudança.</p>
+            <div class="kicker">Collab do Mês</div>
+            <h4><a href="noticia-boas-vindas.html">Boas-vindas à Juk com nova cara</a></h4>
+            <p>Relacionamento e Marketing criaram uma página que orienta o novo assessorado logo após a venda, antes mesmo da reunião inicial.</p>
           </div>
           <div class="note">
             <div class="kicker">Aí Tu Veio</div>
-            <h4>Stephanie Molina assume nova frente na relação com clientes</h4>
-            <p>Com ela chegaram os relatórios retrospectiva e o Programa de Indicações, que transforma a
-              satisfação dos assessorados em novas conexões.</p>
+            <h4><a href="noticia-treinamento-claude.html">Treinamento de IA agiliza rotina do Relacionamento</a></h4>
+            <p>Depois do “Claude aplicado à advocacia”, o time criou três skills para auditorias e relatórios.</p>
+          </div>
+          <div class="note">
+            <div class="kicker">Elogios do Mês</div>
+            <h4><a href="noticia-elogios-de-outubro.html">57 elogios em outubro</a></h4>
+            <p>Gabriela Saling lidera o pódio com 10 menções, seguida por Joanna Holthausen e Rafaela Martins. 16 pessoas foram lembradas pelo nome.</p>
           </div>
         </div>
       </main>
 
       <aside class="rail">
         <div class="block">
-          <h4>Frase da edição</h4>
-          <div class="quote">
-            <p>“Escolhemos jogar um jogo longo. E nele, cada pessoa que entende o todo faz o grupo inteiro
-              avançar.”</p>
-            <div class="who">Eduardo Matzenbacher · Diretor de Operações</div>
-          </div>
-        </div>
-
-        <div class="block">
-          <h4>Agosto em números</h4>
-          <div class="stats">
-            <div class="stat"><b>42</b><span>feedbacks recebidos <br>(+31,3% vs. julho)</span></div>
-            <div class="stat"><b>34</b><span>elogios <br>(+21,4% vs. julho)</span></div>
-            <div class="stat"><b>14</b><span>profissionais citados individualmente</span></div>
-            <div class="stat"><b>8</b><span>menções coletivas à Equipe Juk</span></div>
-          </div>
-        </div>
-
-        <div class="block">
-          <h4>Aniversariantes de setembro</h4>
-          <ul class="people">
-            <li><span class="av">BF<img src="imagens/pessoas/bruna-fuster.webp" alt="" onerror="this.style.display='none'"></span>
-              <div>Bruna Rodrigues Fuster <small>02/09 · Resguardia</small></div>
-            </li>
-            <li><span class="av">JC<img src="imagens/pessoas/jose-cavalcanti.webp" alt="" onerror="this.style.display='none'"></span>
-              <div>José Gabriel Cavalcanti <small>04/09 · Administrativo</small></div>
-            </li>
-            <li><span class="av">GQ<img src="imagens/pessoas/gabriela-queiroz.webp" alt="" onerror="this.style.display='none'"></span>
-              <div>Gabriela Saling Queiroz <small>05/09 · ATP</small></div>
-            </li>
-            <li><span class="av">MS<img src="imagens/pessoas/maisa-silva.webp" alt="" onerror="this.style.display='none'"></span>
-              <div>Maisa Christine R. da Silva <small>15/09 · Marketing</small></div>
-            </li>
-            <li><span class="av">GC<img src="imagens/pessoas/guilherme-cattani.webp" alt="" onerror="this.style.display='none'"></span>
-              <div>Guilherme Juk Cattani <small>18/09 · CEO</small></div>
-            </li>
-            <li><span class="av">GH<img src="imagens/pessoas/gaby-hakuna.webp" alt="" onerror="this.style.display='none'"></span>
-              <div>Gaby Hakuna <small>22/09 · Marketing</small></div>
-            </li>
-            <li><span class="av">AS<img src="imagens/pessoas/agnes-schmidt.webp" alt="" onerror="this.style.display='none'"></span>
-              <div>Agnes Heloisa Schmidt <small>25/09 · Controladoria</small></div>
-            </li>
-            <li><span class="av">EL<img src="imagens/pessoas/elis-brasil.webp" alt="" onerror="this.style.display='none'"></span>
-              <div>Elis Brasil <small>27/09 · Marketing</small></div>
-            </li>
-            <li><span class="av">LB<img src="imagens/pessoas/lara-buss.webp" alt="" onerror="this.style.display='none'"></span>
-              <div>Lara Brito Silva Buss <small>28/09 · Comercial</small></div>
-            </li>
-          </ul>
-        </div>
-
-        <div class="block">
-          <h4>Cattaverso</h4>
-          <ul class="links">
-            <li><b>ADV≠M · Fim do Caos</b>2º evento presencial em Alphaville (SP), 6 e 7 de novembro.
-              <a href="https://www.fimdocaos.com.br/" target="_blank" rel="noopener">fimdocaos.com.br</a>
-            </li>
-            <li><b>100 mil seguidores</b>Marca alcançada pelo big boss — presente antecipado de aniversário.</li>
-            <li><b>1 ano de HOFTV</b>14 programas do Cattacast gravados no primeiro ano do canal.
-              <a href="https://www.youtube.com/@hoftvbr" target="_blank" rel="noopener">youtube.com/@hoftvbr</a>
-            </li>
-            <li><b>Resguardia</b>De 10 mil para 17 mil seguidores em cerca de um mês.</li>
-          </ul>
-        </div>
-
-        <div class="block">
           <h4>Mural</h4>
           <figure class="mural">
-            <img src="imagens/lobos.webp" alt="Pôster Nossos Lobos Favoritos, brincadeira interna do escritório" onerror="this.style.display='none'">
-            <figcaption>Direto da parede do escritório: Lulu, Mama e Jojo em Juk Street.</figcaption>
+            <img src="imagens/jukween-podio.webp" alt="Pódio do 2º Jukween, concurso de fantasias da Juk" onerror="this.style.display='none'">
+            <figcaption>Os vencedores do 2º Jukween.</figcaption>
           </figure>
+          <p class="mural-texto">Numa disputa apertadíssima, os nossos Jukers fizeram jus à fama de competitivos.
+            Organizado pela Administração, o 2º Jukween celebrou os aniversariantes do mês e trouxe leveza para o
+            fim de outubro, com boas risadas no concurso de fantasias. <b>Rayane conquistou o 1º lugar</b>,
+            seguida por <b>Monique, em 2º</b>, e <b>José, em 3º</b>. Parabéns ao trio e a todo mundo que caprichou
+            na produção e entrou na brincadeira!</p>
+        </div>
+
+        <div class="block">
+          <h4>Frase da edição</h4>
+          <div class="quote">
+            <p>“Não conheço nada que mude tanto a vida de uma pessoa custando tão pouco. Custa tempo. O resto é de
+              graça.”</p>
+            <div class="who">Guilherme Cattani · Fundador</div>
+          </div>
+        </div>
+
+        <div class="block">
+          <h4>Outubro em números</h4>
+          <div class="stats">
+            <div class="stat"><b>57</b><span>elogios de clientes</span></div>
+            <div class="stat"><b>16</b><span>pessoas lembradas pelo nome</span></div>
+            <div class="stat"><b>50</b><span>pontos de contato na jornada do cliente</span></div>
+            <div class="stat"><b>~40</b><span>colaboradores na palestra do Outubro Rosa</span></div>
+          </div>
+        </div>
+
+        <div class="block">
+          <h4>Aniversariantes de outubro</h4>
+          <ul class="people">
+            <li><span class="av">TM<img src="imagens/pessoas/thayse-mattei.webp" alt="" onerror="this.style.display='none'"></span>
+              <div>Thayse Varmeling Mattei <small>02/10 · Home</small></div>
+            </li>
+            <li><span class="av">TR<img src="imagens/pessoas/theivison-rocha.webp" alt="" onerror="this.style.display='none'"></span>
+              <div>Theivison Vieira Lopes Rocha <small>08/10 · ATP</small></div>
+            </li>
+            <li><span class="av">EM<img src="imagens/pessoas/eduardo-matzenbacher.webp" alt="" onerror="this.style.display='none'"></span>
+              <div>Eduardo Matzenbacher <small>21/10 · Diretoria</small></div>
+            </li>
+          </ul>
         </div>
 
         <div class="block">
@@ -818,15 +805,16 @@
 
     <section class="cta">
       <div>
-        <h5>Tem pauta para a Edição #02?</h5>
-        <p>Conta pra gente: uma conquista de bastidor, uma boa notícia do seu núcleo ou alguém que merece um
-          "aí tu veio". Envie pela <a href="https://jukcattani.com.br/pautas/" target="_blank" rel="noopener">página de pautas</a>.</p>
+        <h5>Esse espaço quer o seu nome</h5>
+        <p>“Não espere alguém perceber, porque o mundo raramente funciona assim.” Leia a
+          <a href="noticia-esse-espaco-quer-o-seu-nome.html">carta da editora</a> e mande a sua pauta para a
+          Edição #03 pela <a href="https://jukcattani.com.br/pautas/" target="_blank" rel="noopener">página de pautas</a>.</p>
       </div>
       <a class="btn" href="edicao.html">Ler a edição completa</a>
     </section>
 
     <footer>
-      <span>ZINE JUK · Edição #01 · Setembro de 2026</span>
+      <span>ZINE JUK · Edição #02 · Outubro de 2026</span>
       <span>Jornal interno da Juk Cattani</span>
     </footer>
 
