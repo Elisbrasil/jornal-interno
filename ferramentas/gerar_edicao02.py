@@ -280,7 +280,7 @@ M["juk-after"] = dict(
     corpo=f"""            <p class="linha-fina">Novo plantão cobre noites e fins de semana para que quem procura a Juk seja
               atendido na hora em que precisa.</p>
 
-{foto("juk-after.webp", "Parte do time que se reveza no plantão do Juk After", "Parte do time que se reveza no plantão do Juk After.", classe="photo card", estilo="--ar: 16 / 9")}
+{foto("juk-after.webp", "Time que se reveza no plantão do Juk After", "Time que se reveza no plantão do Juk After.", classe="photo card", estilo="--ar: 16 / 9")}
 
             <p>Quem chama a Juk pelo WhatsApp costuma chegar com o interesse lá em cima. Viu um post no Instagram
               ou um anúncio e resolveu perguntar na hora. Entre janeiro e agosto, mais de mil pessoas procuraram o
@@ -446,11 +446,13 @@ M["treinamento-claude"] = dict(
 )
 
 M["caixa"] = dict(
-    arquivo="noticia-caixa-volta-a-respirar.html", editoria="movimento", og="edicao-02.jpg",
+    arquivo="noticia-caixa-volta-a-respirar.html", editoria="movimento", og="caixa-volta-a-respirar.jpg",
     titulo="Quando o caixa volta a respirar graças à Juk",
     descricao="Um plano de ação construído a partir de uma conversa franca devolveu fôlego financeiro a um cliente e mostra como o olhar da Juk alcança a saúde do negócio.",
     corpo="""            <p class="linha-fina">Um plano de ação construído a partir de uma conversa franca devolveu fôlego
               financeiro a um cliente e mostra como o olhar da Juk alcança a saúde do negócio.</p>
+
+""" + foto("caixa-volta-a-respirar.webp", "Brunna Letícia, advogada da Juk", "Brunna Letícia, advogada da Juk.", classe="photo card", estilo="--ar: 16 / 9") + """
 
             <p>No fim do ano passado, um dos clientes mais importantes da Juk vivia um momento de preocupação.
               Depois de alguns anos de operação, a inadimplência pesava no caixa e o cenário pedia atenção. Ele
@@ -646,7 +648,7 @@ ASIDES = {
             <ul class="lista">
               <li><b>Segunda a sexta:</b> das 18h às 22h</li>
               <li><b>Sábados e domingos:</b> período integral</li>
-              <li><b>Rodízio</b> entre diretoria, comercial e administração</li>
+              <li><b>Rodízio</b> entre o time do comercial</li>
               <li>Quem está de plantão atende, entende o caso e <b>já agenda a reunião</b></li>
             </ul>
           </div>

@@ -24,6 +24,7 @@ ORIGEM = {
     "tati cotrim": ("tati-cotrim.webp", "treinamento-claude.jpg", "foto"),
     "img_4709": ("outubro-rosa.webp", "outubro-rosa.jpg", "foto"),
     "mockup": ("boas-vindas.webp", "boas-vindas.jpg", "foto"),
+    "brunna leticia": ("caixa-volta-a-respirar.webp", "caixa-volta-a-respirar.jpg", "foto"),
     # rostos (matéria da Assessoria Ativa) e aniversariantes
     "ana": ("pessoas/ana-bittencourt.webp", None, "rosto"),
     "monique": ("pessoas/monique-bitencourt.webp", None, "rosto"),
