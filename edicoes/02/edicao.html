@@ -1,0 +1,1552 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZINE JUK — Edição #02 completa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #2a3550;
+      --navy-deep: #1d2639;
+      --gold: #dfa86a;
+      --gold-soft: #f2dcc2;
+      --paper: #fbf9f6;
+      --ink: #1a1f2c;
+      --muted: #6b7183;
+      --rule: #dcd7cf;
+      --max: 1240px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #e9e6e0;
+      color: var(--ink);
+      font-family: 'Inter', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 60px;
+    }
+
+    .sheet {
+      max-width: var(--max);
+      margin: 0 auto;
+      background: var(--paper);
+      box-shadow: 0 24px 60px rgba(26, 31, 44, .18);
+    }
+
+    .strip {
+      background: var(--navy);
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 9px 32px;
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    .strip span {
+      opacity: .75;
+    }
+
+    .strip .gold {
+      color: var(--gold);
+      opacity: 1;
+      font-weight: 600;
+    }
+
+    .masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      padding: 20px 32px 16px;
+      border-bottom: 3px solid var(--navy);
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      width: 160px;
+      height: auto;
+      flex: none;
+    }
+
+    .back {
+      font-size: 11px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--navy);
+      text-decoration: none;
+      border: 1px solid var(--navy);
+      padding: 9px 16px;
+    }
+
+    .back:hover {
+      background: var(--navy);
+      color: #fff;
+    }
+
+    nav {
+      display: flex;
+      gap: 16px;
+      padding: 12px 32px;
+      border-bottom: 1px solid var(--rule);
+      font-size: 11.5px;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--navy);
+      overflow-x: auto;
+      position: sticky;
+      top: 0;
+      background: var(--paper);
+      z-index: 5;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: inherit;
+      white-space: nowrap;
+      padding-bottom: 2px;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .sumario {
+      padding: 34px 32px 10px;
+    }
+
+    .sumario h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 26px;
+      margin: 0 0 6px;
+      color: var(--navy-deep);
+    }
+
+    .sumario>p {
+      margin: 0 0 22px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .sumario ol {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0 34px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: s;
+    }
+
+    .sumario li {
+      counter-increment: s;
+      padding: 11px 0;
+      border-bottom: 1px dashed var(--rule);
+      font-size: 14px;
+    }
+
+    .sumario li::before {
+      content: counter(s, decimal-leading-zero);
+      color: var(--gold);
+      font-weight: 700;
+      margin-right: 10px;
+      font-size: 12px;
+    }
+
+    .sumario a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .sumario a:hover {
+      color: var(--gold);
+    }
+
+    .sumario small {
+      color: var(--muted);
+    }
+
+    .editoria {
+      padding: 40px 32px 10px;
+      border-top: 1px solid var(--rule);
+      margin-top: 30px;
+    }
+
+    .editoria-head {
+      border-bottom: 3px solid var(--navy);
+      padding-bottom: 12px;
+      margin-bottom: 26px;
+    }
+
+    .editoria-head h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 30px;
+      line-height: 1.1;
+      margin: 0 0 6px;
+      color: var(--navy-deep);
+    }
+
+    .editoria-head p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+      max-width: 70ch;
+    }
+
+    .conteudo {
+      display: grid;
+      grid-template-columns: 1fr 280px;
+      gap: 44px;
+    }
+
+    .conteudo.solo {
+      grid-template-columns: 1fr;
+      max-width: 820px;
+    }
+
+    h3.titulo {
+      font-family: 'Fraunces', serif;
+      font-size: 26px;
+      line-height: 1.15;
+      color: var(--navy-deep);
+      margin: 0 0 14px;
+      letter-spacing: -.01em;
+    }
+
+    h3.titulo+.assinatura {
+      margin-top: -8px;
+    }
+
+    .share {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      margin-left: 10px;
+      vertical-align: 3px;
+      padding: 0;
+      border: 1px solid var(--rule);
+      border-radius: 50%;
+      background: transparent;
+      color: var(--navy);
+      cursor: pointer;
+      transition: background .15s, color .15s, border-color .15s;
+    }
+
+    .share:hover {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+    }
+
+    .share.ok {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #fff;
+    }
+
+    .share svg {
+      width: 13px;
+      height: 13px;
+    }
+
+    .share-fim {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      font-size: 10.5px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .share-fim .share {
+      margin-left: 0;
+      vertical-align: baseline;
+    }
+
+    .assinatura {
+      font-size: 11px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+      margin: 0 0 18px;
+    }
+
+    .artigo p {
+      font-size: 15.5px;
+      line-height: 1.72;
+      color: #3d4457;
+      margin: 0 0 16px;
+    }
+
+    .artigo h4 {
+      font-family: 'Fraunces', serif;
+      font-size: 20px;
+      color: var(--navy-deep);
+      margin: 26px 0 10px;
+    }
+
+    .artigo+.artigo {
+      margin-top: 38px;
+      padding-top: 32px;
+      border-top: 1px solid var(--rule);
+    }
+
+    .photo {
+      position: relative;
+      height: 320px;
+      margin: 0 0 22px;
+      background: linear-gradient(135deg, var(--navy) 0%, #3c4a6d 55%, var(--gold) 160%);
+      display: flex;
+      align-items: flex-end;
+      padding: 16px;
+    }
+
+    .photo.grafico {
+      background: linear-gradient(135deg, #3c4a6d 0%, var(--navy) 60%, #6b5a45 150%);
+      height: 400px;
+    }
+
+    .photo.alta {
+      height: auto;
+      aspect-ratio: var(--ar, 720 / 380);
+    }
+
+    .photo.card {
+      height: auto;
+      aspect-ratio: var(--ar, 16 / 9);
+      background: var(--navy-deep);
+    }
+
+    .photo.card::before {
+      content: none;
+    }
+
+    .photo.card img {
+      object-fit: contain;
+      object-position: center;
+      background: transparent;
+    }
+
+    .photo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 30%;
+      z-index: 1;
+    }
+
+    .photo.grafico img {
+      object-fit: contain;
+      object-position: center;
+      background: #fdf9f0;
+    }
+
+    .photo::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(to top, rgba(29, 38, 57, .82), rgba(29, 38, 57, 0) 55%);
+    }
+
+    .photo figcaption {
+      position: relative;
+      z-index: 3;
+      color: rgba(255, 255, 255, .9);
+      font-size: 11.5px;
+      line-height: 1.5;
+      max-width: 66%;
+    }
+
+    .pull {
+      border-left: 4px solid var(--gold);
+      background: #f6f2ec;
+      padding: 20px 22px;
+      margin: 24px 0;
+    }
+
+    .pull p {
+      font-family: 'Fraunces', serif;
+      font-size: 19px;
+      line-height: 1.4;
+      color: var(--navy-deep);
+      margin: 0 0 8px;
+    }
+
+    .pull span {
+      font-size: 11px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .callout {
+      background: var(--navy);
+      color: #fff;
+      padding: 22px 24px;
+      margin: 26px 0;
+    }
+
+    .callout h4 {
+      font-size: 11px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 0 0 12px;
+      font-weight: 700;
+    }
+
+    .callout p,
+    .callout li {
+      color: rgba(255, 255, 255, .88);
+      font-size: 14.5px;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .callout ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .callout li {
+      margin-bottom: 7px;
+    }
+
+    aside h5 {
+      font-size: 11px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin: 0 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--navy);
+      font-weight: 700;
+    }
+
+    .block {
+      margin-bottom: 28px;
+    }
+
+    .stats {
+      display: grid;
+      gap: 2px;
+      background: var(--rule);
+    }
+
+    .stat {
+      background: var(--paper);
+      padding: 12px 14px;
+    }
+
+    .stat b {
+      display: block;
+      font-family: 'Fraunces', serif;
+      font-size: 24px;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .stat span {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .lista {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .lista li {
+      padding: 9px 0;
+      border-bottom: 1px dashed var(--rule);
+      font-size: 13px;
+      line-height: 1.5;
+      color: #4b5164;
+    }
+
+    .lista b {
+      color: var(--navy-deep);
+    }
+
+    .box {
+      background: var(--gold-soft);
+      padding: 18px 20px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: #5c5346;
+    }
+
+    .box b {
+      display: block;
+      color: var(--navy-deep);
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    .box a {
+      color: var(--navy);
+      font-weight: 600;
+      word-break: break-all;
+    }
+
+    .notas {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px 34px;
+    }
+
+    .nota {
+      border-top: 2px solid var(--navy);
+      padding-top: 14px;
+    }
+
+    .nota h4 {
+      font-family: 'Fraunces', serif;
+      font-size: 19px;
+      line-height: 1.2;
+      margin: 0 0 8px;
+      color: var(--navy-deep);
+    }
+
+    .nota p {
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: #4b5164;
+      margin: 0 0 8px;
+    }
+
+    .nota a {
+      font-size: 12px;
+      color: var(--navy);
+      font-weight: 600;
+      word-break: break-all;
+    }
+
+    .intro-aniv {
+      font-size: 15.5px;
+      line-height: 1.7;
+      color: #3d4457;
+      font-style: italic;
+      margin: 0 0 24px;
+      max-width: 70ch;
+    }
+
+    .aniversariantes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .pessoa {
+      background: #f6f2ec;
+      padding: 18px 18px 20px;
+      border-top: 3px solid var(--gold);
+    }
+
+    .pessoa .top {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin-bottom: 10px;
+    }
+
+    .pessoa .av {
+      width: 38px;
+      height: 38px;
+      flex: none;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pessoa .av img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .pessoa b {
+      display: block;
+      font-size: 14px;
+      color: var(--navy-deep);
+      line-height: 1.25;
+    }
+
+    .pessoa .data {
+      font-size: 11px;
+      letter-spacing: .1em;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .pessoa p {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.6;
+      color: #4b5164;
+    }
+
+    .fecho {
+      margin: 26px 0 0;
+      font-family: 'Fraunces', serif;
+      font-size: 19px;
+      line-height: 1.45;
+      color: var(--navy-deep);
+    }
+
+    .cta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      background: var(--gold-soft);
+      border-top: 3px solid var(--gold);
+      padding: 22px 32px;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    .cta h5 {
+      font-family: 'Fraunces', serif;
+      font-size: 20px;
+      margin: 0 0 4px;
+      color: var(--navy-deep);
+      border: none;
+      padding: 0;
+      letter-spacing: normal;
+      text-transform: none;
+    }
+
+    .cta p {
+      margin: 0;
+      font-size: 13px;
+      color: #5c5346;
+    }
+
+    .cta p a {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .btn {
+      background: var(--navy);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 22px;
+      font-size: 11.5px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    footer {
+      background: var(--navy-deep);
+      color: rgba(255, 255, 255, .6);
+      padding: 16px 32px;
+      font-size: 11px;
+      letter-spacing: .08em;
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 900px) {
+      .conteudo {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .sumario ol,
+      .notas,
+      .aniversariantes {
+        grid-template-columns: 1fr;
+      }
+
+      .strip {
+        flex-direction: column;
+        gap: 4px;
+        text-align: center;
+      }
+
+      nav {
+        position: static;
+      }
+
+      .photo,
+      .photo.grafico {
+        height: auto;
+        aspect-ratio: 16 / 9;
+      }
+    }
+  
+    .linha-fina {
+      font-family: 'Fraunces', serif;
+      font-style: italic;
+      font-size: 18px;
+      line-height: 1.5;
+      color: var(--muted);
+      margin: -6px 0 22px;
+    }
+
+    .rostos {
+      list-style: none;
+      margin: 6px 0 26px;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px 14px;
+    }
+
+    .rostos li {
+      width: 120px;
+      text-align: center;
+      font-size: 11.5px;
+      line-height: 1.4;
+      color: var(--muted);
+    }
+
+    .rostos .av {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 9px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      font-weight: 700;
+      position: relative;
+      overflow: hidden;
+      border: 3px solid var(--gold-soft);
+    }
+
+    .rostos .av img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .rostos b {
+      display: block;
+      font-size: 13px;
+      color: var(--navy-deep);
+    }
+
+    .assina-carta {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+    }
+
+    .assina-carta b {
+      display: block;
+      font-family: 'Fraunces', serif;
+      font-size: 19px;
+      color: var(--navy-deep);
+    }
+
+    .assina-carta small {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="sheet">
+
+    <div class="strip">
+      <span>Circulação interna · Juk Cattani</span>
+      <span class="gold">Edição #02 — Outubro / 2026</span>
+      <span><a href="../../index.html" style="color:inherit">← Ir para a edição atual</a></span>
+    </div>
+
+    <header class="masthead">
+      <img class="logo" src="../../imagens/logo-zine-juk.webp" alt="ZINE JUK">
+      <a class="back" href="index.html">← Voltar para a capa</a>
+    </header>
+
+    <nav>
+      <a href="index.html">Capa</a>
+      <a href="materia.html">Voz do Time</a>
+      <a href="#prova-de-bastidor">Prova de Bastidor</a>
+      <a href="#collab">Collab do Mês</a>
+      <a href="#ai-tu-veio">Aí Tu Veio</a>
+      <a href="#movimento">Movimento Juk</a>
+      <a href="#a-juk-ouviu">A Juk Ouviu</a>
+      <a href="#elogios">Elogios do Mês</a>
+      <a href="#aniversariantes">Aniversariantes</a>
+    </nav>
+
+    <section class="sumario">
+      <h2>Nesta edição</h2>
+      <p>Edição #02 · Outubro de 2026</p>
+      <ol>
+        <li><a href="materia.html">Por que alguém escolheria você?</a>
+          <small>— Voz do Time</small>
+        </li>
+        <li><a href="#prova-de-bastidor">Juk After: porque o problema não espera o horário comercial</a>
+          <small>— Prova de Bastidor</small>
+        </li>
+        <li><a href="#collab">Boas-vindas à Juk com nova cara</a>
+          <small>— Collab do Mês</small>
+        </li>
+        <li><a href="#ai-tu-veio">Assessoria Ativa prepara o primeiro contato e treinamento de IA agiliza o Relacionamento</a>
+          <small>— Aí Tu Veio</small>
+        </li>
+        <li><a href="#movimento">O caixa que voltou a respirar, a denúncia arquivada e o Outubro Rosa</a>
+          <small>— Movimento Juk</small>
+        </li>
+        <li><a href="#a-juk-ouviu">Mapa da jornada do cliente orienta melhorias na Assessoria Ativa</a>
+          <small>— A Juk Ouviu</small>
+        </li>
+        <li><a href="#elogios">Elogios de outubro: 57 registros e 16 pessoas lembradas pelo nome</a>
+          <small>— Elogios do Mês</small>
+        </li>
+        <li><a href="#aniversariantes">Feliz aniversário pra quem faz a Juk ser a Juk</a>
+          <small>— Aniversariantes</small>
+        </li>
+        <li><a href="#voz-do-time">Esse espaço quer o seu nome</a>
+          <small>— Carta da editora</small>
+        </li>
+      </ol>
+    </section>
+
+    <section class="editoria" id="prova-de-bastidor">
+      <div class="editoria-head">
+        <h2>Prova de Bastidor</h2>
+        <p>Conquista de bastidor, com prova e técnica.</p>
+      </div>
+
+      <div class="conteudo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">Juk After: porque o problema não espera o horário comercial</h3>
+
+            <p class="linha-fina">Novo plantão cobre noites e fins de semana para que quem procura a Juk seja
+              atendido na hora em que precisa.</p>
+
+            <figure class="photo card" style="--ar: 16 / 9">
+              <img src="../../imagens/juk-after.webp" alt="Time que se reveza no plantão do Juk After" onerror="this.style.display='none'">
+              <figcaption>Time que se reveza no plantão do Juk After.</figcaption>
+            </figure>
+
+            <p>Quem chama a Juk pelo WhatsApp costuma chegar com o interesse lá em cima. Viu um post no Instagram
+              ou um anúncio e resolveu perguntar na hora. Entre janeiro e agosto, mais de mil pessoas procuraram o
+              escritório assim, por iniciativa própria. Boa parte dessas mensagens chega à noite e nos fins de
+              semana, fora do horário comercial, e acabava esperando o próximo expediente para receber resposta.</p>
+
+            <p>O padrão apareceu numa leitura de quase 3 mil conversas do Digisac feita pelo marketing e levada ao
+              Comitê de Receita. Diretoria, comercial e administração assumiram a tarefa de estruturar um sistema
+              de plantão, que já vem mostrando resultado.</p>
+
+            <h4>Como funciona</h4>
+
+            <p>O plantão funciona de segunda a sexta, das 18h às 22h, e em período integral aos sábados e domingos.
+              O time se reveza em rodízio, e quem está de plantão atende o lead na hora, entende o caso e já agenda
+              a reunião com o especialista. Assim a conversa começa enquanto a dúvida ainda está fresca, e o lead
+              chega à reunião qualificado e com horário marcado.</p>
+
+            <p>Em pouco mais de um mês de teste, o Juk After gerou a venda de duas assessorias e de um pacote de
+              documentos, em conversas que começaram em horários nos quais a mensagem antes ficaria parada até o
+              dia seguinte.</p>
+
+            <div class="pull">
+              <p>“É um programa que já apresentou resultado a curto prazo, principalmente no que concerne ao
+                atendimento aos finais de semana, que impactaram na contratação de duas assessorias ainda neste
+                mês.”</p>
+              <span>Gabriel Bellini · Head de Relações com o Mercado</span>
+            </div>
+
+            <p>Por trás de cada mensagem que chega às nove da noite ou num domingo, quase sempre existe alguém com
+              uma preocupação real, que não escolhe hora para aparecer. Para a Juk, responder nesse momento é uma
+              forma de dizer a essa pessoa que o problema dela foi ouvido.</p>
+
+            <p>O próximo passo é acompanhar o plantão ao longo dos meses e entender como ele muda a experiência de
+              quem procura a gente fora do expediente.</p>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-juk-after.html" data-titulo="Juk After: porque o problema não espera o horário comercial" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="block">
+            <h5>Como funciona o plantão</h5>
+            <ul class="lista">
+              <li><b>Segunda a sexta:</b> das 18h às 22h</li>
+              <li><b>Sábados e domingos:</b> período integral</li>
+              <li><b>Rodízio</b> entre o time do comercial</li>
+              <li>Quem está de plantão atende, entende o caso e <b>já agenda a reunião</b></li>
+            </ul>
+          </div>
+          <div class="block">
+            <h5>Juk After em números</h5>
+            <div class="stats">
+              <div class="stat"><b>+1 mil</b><span>pessoas procuraram a Juk pelo WhatsApp entre janeiro e agosto</span></div>
+              <div class="stat"><b>~3 mil</b><span>conversas do Digisac analisadas pelo marketing</span></div>
+              <div class="stat"><b>2 + 1</b><span>assessorias e pacote de documentos vendidos em pouco mais de um mês</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="editoria" id="collab">
+      <div class="editoria-head">
+        <h2>Collab do Mês</h2>
+        <p>Quando áreas diferentes se juntam para construir algo novo.</p>
+      </div>
+
+      <div class="conteudo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">Boas-vindas à Juk com nova cara</h3>
+
+            <figure class="photo card" style="--ar: 16 / 9">
+              <img src="../../imagens/boas-vindas.webp" alt="Página de boas-vindas dos novos assessorados da Juk" onerror="this.style.display='none'">
+              <figcaption>A nova página de boas-vindas que o assessorado recebe logo após a venda.</figcaption>
+            </figure>
+
+            <p>Uma mudança muito esperada já está em atividade: a reestruturação das boas-vindas dos novos
+              assessorados da Juk, feita pelo Relacionamento, com o suporte do Marketing.</p>
+
+            <p>Agora, logo após o fechamento da venda, o cliente recebe acesso a uma página com material de
+              boas-vindas para orientar os primeiros passos e esclarecer dúvidas, preenchendo o intervalo até a
+              reunião inicial.</p>
+
+            <p>A etapa ganhou fluxo e agenda próprios. Desde o primeiro dia, o assessorado conhece o canal do
+              Relacionamento, facilitando os próximos contatos, como relatórios, comunicados e pesquisas.</p>
+
+            <p>A mudança faz parte das melhorias identificadas no mapa da jornada do cliente. Para Tatiana Cotrim,
+              head de Relacionamento, esses ajustes reforçam os controles internos e:</p>
+
+            <div class="pull">
+              <p>“Podem fazer grande diferença na percepção dos nossos assessorados sobre os serviços e sobre o
+                valor que entregamos.”</p>
+              <span>Tatiana Cotrim · Head de Relacionamento</span>
+            </div>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-boas-vindas.html" data-titulo="Boas-vindas à Juk com nova cara" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="block">
+            <h5>Quem fez</h5>
+            <ul class="lista">
+              <li><b>Relacionamento</b> — reestruturação das boas-vindas</li>
+              <li><b>Marketing</b> — suporte na página e no material</li>
+            </ul>
+          </div>
+          <div class="block">
+            <h5>O que muda</h5>
+            <ul class="lista">
+              <li>Página de boas-vindas <b>logo após a venda</b></li>
+              <li>Fluxo e agenda próprios até a reunião inicial</li>
+              <li>Canal do Relacionamento conhecido <b>desde o primeiro dia</b></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="editoria" id="ai-tu-veio">
+      <div class="editoria-head">
+        <h2>Aí Tu Veio</h2>
+        <p>Celebra quem resolveu algo fora da própria função, evitou um perrengue ou teve uma iniciativa que merece ser exaltada.</p>
+      </div>
+
+      <div class="conteudo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">Assessoria Ativa da Juk passa a preparar advogados para o primeiro contato com o cliente</h3>
+
+            <figure class="photo card" style="--ar: 4 / 3">
+              <img src="../../imagens/assessoria-ativa.webp" alt="Integrantes do squad Assessoria Ativa diante da janela do escritório" onerror="this.style.display='none'">
+              <figcaption>Squad Assessoria Ativa.</figcaption>
+            </figure>
+
+            <p>Desde outubro, os advogados da Juk Cattani chegam à primeira conversa com um cliente novo já sabendo
+              com quem vão falar. A Assessoria Ativa implantou um procedimento que não existia até então: a cada
+              cliente que entra, o grupo dos advogados recebe um resumo com o perfil da clínica, o cenário atual do
+              negócio e os pontos de atenção para cada núcleo. A iniciativa é conduzida por Janaína Amorim, líder
+              do squad Assessoria Ativa.</p>
+
+            <p>A mudança surgiu de uma lacuna percebida no dia a dia. Na reunião inicial, o time preenche com o
+              cliente uma ficha de anamnese, que fica salva na pasta dele, mas nem sempre os advogados consultavam
+              o documento antes do primeiro contato. A partir de uma sugestão do diretor de operações, Eduardo
+              Matzenbacher, Janaína montou com a analista jurídica Anyelle Mendes um modelo de mensagem que reúne
+              o essencial de cada cliente.</p>
+
+            <p>O resumo mostra quem são os profissionais da clínica, como ela está estruturada, quais desafios
+              enfrenta e o que cada núcleo deve priorizar. Também indica o canal de contato e o advogado
+              responsável.</p>
+
+            <h4>O que muda para os núcleos</h4>
+
+            <ul class="rostos">
+              <li><span class="av">AM<img src="../../imagens/pessoas/anyelle-mendes.webp" alt="" onerror="this.style.display='none'"></span><b>Anyelle Mendes</b>Analista jurídica</li>
+              <li><span class="av">AB<img src="../../imagens/pessoas/ana-bittencourt.webp" alt="" onerror="this.style.display='none'"></span><b>Ana Bittencourt</b>Líder · Velozes e Furiosos</li>
+              <li><span class="av">MB<img src="../../imagens/pessoas/monique-bitencourt.webp" alt="" onerror="this.style.display='none'"></span><b>Monique Bitencourt</b>Advogada · ATP</li>
+              <li><span class="av">BV<img src="../../imagens/pessoas/brunna-viana.webp" alt="" onerror="this.style.display='none'"></span><b>Brunna Viana</b>Advogada · ATP</li>
+              <li><span class="av">GQ<img src="../../imagens/pessoas/gabriela-saling.webp" alt="" onerror="this.style.display='none'"></span><b>Gabriela Saling Queiroz</b>Advogada · ATP</li>
+              <li><span class="av">MG<img src="../../imagens/pessoas/maite-guerra.webp" alt="" onerror="this.style.display='none'"></span><b>Maitê Guerra</b>Líder · ATP</li>
+            </ul>
+
+            <p>Para Ana Bittencourt, advogada líder do núcleo Velozes e Furiosos, o resumo não substitui a escuta,
+              mas encurta o caminho. “Cada cliente é bem complexo e a gente precisa ouvir ele para entender mais
+              profundamente, mas o resumo dá um panorama e prepara os advogados para o primeiro contato”,
+              afirma.</p>
+
+            <p>No núcleo ATP, a advogada Monique Bitencourt destaca o quanto conhecer o perfil do cliente pesa na
+              comunicação. Para ela, o resumo “é genial, porque passa para nós advogados um panorama bem amplo de
+              quais os perfis dos clientes, o que eles esperam, como cada um reage”. Segundo Monique, com os
+              clientes novos que chegaram ao núcleo desde então, “tudo fluiu perfeitamente na comunicação e na
+              entrega dos serviços”.</p>
+
+            <p>Brunna Viana, também do ATP, conta que o resumo fez diferença no atendimento de um cliente que
+              exigia retornos rápidos. Ao ler o perfil, soube que eram pessoas diretas e práticas, e ajustou a
+              abordagem. “Eu não perdi muito tempo na apresentação e primeiro contato, como sempre faço com os
+              clientes, já fui direto ao ponto. Isso com certeza deu uma boa impressão a eles, sabendo que todo
+              escritório teve conhecimento de quem e como são”, diz.</p>
+
+            <div class="pull">
+              <p>“Eu sempre dou uma lida em todos os resumos, mesmo de outros núcleos. Para mim, é muito importante
+                saber o perfil total de nossos clientes e como está o panorama de nossos atendidos, ajuda a
+                entender, inclusive, como está nosso mercado!”</p>
+              <span>Brunna Viana · Advogada do núcleo ATP</span>
+            </div>
+
+            <p>Do mesmo núcleo, a advogada Gabriela Saling Queiroz conta que o resumo ajudou na elaboração de
+              termos para uma clínica cuja proprietária é bastante exigente e tem preferências muito específicas em
+              relação aos documentos. Pelo resumo, ela pôde entender o momento da clínica, suas particularidades e
+              o cuidado necessário na elaboração dos materiais. “Com essas informações prévias, conseguimos
+              direcionar melhor o trabalho, ter mais clareza sobre o que o cliente espera e oferecer um atendimento
+              mais alinhado à sua realidade, evitando abordagens genéricas”, afirma.</p>
+
+            <p>A líder do núcleo ATP, Maitê Guerra, resume a recepção da iniciativa: “Amei e já elogiei as meninas
+              pela iniciativa.”</p>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-assessoria-ativa.html" data-titulo="Assessoria Ativa da Juk passa a preparar advogados para o primeiro contato com o cliente" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+
+          <article class="artigo">
+            <h3 class="titulo">Conhecimento compartilhado em treinamento agiliza rotina do Relacionamento</h3>
+
+            <figure class="photo">
+              <img src="../../imagens/tati-cotrim.webp" alt="Tatiana Cotrim, head de Relacionamento" onerror="this.style.display='none'">
+              <figcaption>Tatiana Cotrim, head de Relacionamento.</figcaption>
+            </figure>
+
+            <p>O treinamento interno “Claude aplicado à advocacia”, conduzido por Tammy Silva dos Santos em 24 de
+              setembro, já trouxe melhorias para o time de Relacionamento. A equipe aplicou o que aprendeu para
+              simplificar a produção de auditorias e relatórios e reduzir o retrabalho com formatação.</p>
+
+            <p>Antes, os documentos passavam por várias revisões para ajustar o padrão e facilitar a leitura.
+              Agora, o time reúne os materiais e recebe uma versão já estruturada, com mais tempo para se dedicar
+              ao conteúdo.</p>
+
+            <div class="pull">
+              <p>“Otimizou o tempo do time reunindo tudo o que costumamos fazer nesse tipo de tarefa.”</p>
+              <span>Tatiana Cotrim · Head de Relacionamento</span>
+            </div>
+
+            <p>A mudança foi viabilizada pela criação de três skills no Claude, que padronizam tarefas
+              recorrentes. A última delas também poderá ser utilizada por outras equipes do escritório para
+              organizar falas, compromissos e encaminhamentos, ampliando o alcance do aprendizado
+              compartilhado.</p>
+
+            <div class="callout">
+              <h4>As três skills</h4>
+              <ul>
+                <li>Auditoria de casos</li>
+                <li>Relatório mensal da CIC (Central de Inteligência do Cliente)</li>
+                <li>Relatório de reuniões, que pode ser usado por outras equipes</li>
+              </ul>
+            </div>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-treinamento-claude.html" data-titulo="Conhecimento compartilhado em treinamento agiliza rotina do Relacionamento" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="block">
+            <h5>Nesta editoria</h5>
+            <ul class="lista">
+              <li><b>Assessoria Ativa</b> — resumo do cliente antes do primeiro contato</li>
+              <li><b>Relacionamento</b> — três skills no Claude para auditorias e relatórios</li>
+            </ul>
+          </div>
+          <div class="block">
+            <h5>O que o resumo traz</h5>
+            <ul class="lista">
+              <li>Quem são os profissionais da clínica</li>
+              <li>Como ela está estruturada</li>
+              <li>Quais desafios enfrenta</li>
+              <li>O que cada núcleo deve priorizar</li>
+              <li>Canal de contato e advogado responsável</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="editoria" id="movimento">
+      <div class="editoria-head">
+        <h2>Movimento Juk</h2>
+        <p>O que o nosso trabalho provoca lá fora.</p>
+      </div>
+
+      <div class="conteudo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">Quando o caixa volta a respirar graças à Juk</h3>
+
+            <p class="linha-fina">Um plano de ação construído a partir de uma conversa franca devolveu fôlego
+              financeiro a um cliente e mostra como o olhar da Juk alcança a saúde do negócio.</p>
+
+            <figure class="photo card" style="--ar: 16 / 9">
+              <img src="../../imagens/caixa-volta-a-respirar.webp" alt="Brunna Letícia, advogada da Juk" onerror="this.style.display='none'">
+              <figcaption>Brunna Letícia, advogada da Juk.</figcaption>
+            </figure>
+
+            <p>No fim do ano passado, um dos clientes mais importantes da Juk vivia um momento de preocupação.
+              Depois de alguns anos de operação, a inadimplência pesava no caixa e o cenário pedia atenção. Ele
+              decidiu abrir os números com o escritório, e foi a partir dessa conversa que o Núcleo ATP estruturou
+              um plano de ação junto com a equipe.</p>
+
+            <p>A advogada Brunna Letícia conta que o primeiro passo foi olhar para a origem do problema. Os
+              contratos foram revistos e passaram a prever cobrança por módulo, conforme a previsão legal. A multa
+              foi ajustada aos parâmetros que o Judiciário costuma acolher, o que trouxe mais segurança na hora de
+              cobrar.</p>
+
+            <p>Com a base contratual reorganizada, vieram as ações práticas: um mutirão de cobrança, o
+              acompanhamento semanal dos devedores e a condução dos processos, que resultaram em sentenças
+              procedentes e bloqueio de contas. A partir daí, os próprios devedores passaram a procurar o cliente
+              para fechar acordo.</p>
+
+            <p>Na reunião mensal de outubro, veio o retorno. O cliente fez questão de contar que o caixa começou a
+              mudar, com entradas significativas frente às inadimplências. As brechas que alimentavam o problema
+              foram fechadas, e o resultado aparece onde ele mais sente: no dia a dia financeiro da empresa.</p>
+
+            <div class="callout">
+              <h4>Fica o agradecimento</h4>
+              <p>Obrigada, Brunna, por trazer essa história para o Zine. Ela mostra, na prática, o que significa
+                lutar pelos negócios mais valiosos e respeitados da harmonização.</p>
+            </div>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-caixa-volta-a-respirar.html" data-titulo="Quando o caixa volta a respirar graças à Juk" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+
+          <article class="artigo">
+            <h3 class="titulo">Contrato bem-feito, denúncia arquivada</h3>
+
+            <figure class="photo card" style="--ar: 3213 / 2304">
+              <img src="../../imagens/denuncia-arquivada.webp" alt="Escultura de rosto pedindo silêncio diante da janela do escritório, com a cidade ao fundo" onerror="this.style.display='none'">
+              <figcaption>Uma cláusula escrita desde o início falou mais alto no CRO.</figcaption>
+            </figure>
+
+            <p>Em outubro, uma das vitórias que fizeram o time vibrar veio do Conselho Regional de Odontologia. A
+              comissão de ética acolheu integralmente a defesa conduzida pelo time do Núcleo Home e opinou pelo
+              arquivamento de uma denúncia contra uma clínica cliente da Juk.</p>
+
+            <p>A paciente tinha feito a consulta inicial com uma profissional e, no dia do procedimento, foi
+              atendida por outra. Sentiu-se lesada e levou o caso ao CRO, que poderia ter aberto processo contra a
+              profissional da consulta.</p>
+
+            <p>O que decidiu o caso foi um detalhe que estava no contrato desde o início. Uma cláusula informava
+              que a clínica é multidisciplinar e que o procedimento poderia ser feito por mais de um profissional.
+              O Conselho também levou em conta que a paciente aceitou o atendimento com outra pessoa e ficou
+              satisfeita com o resultado.</p>
+
+            <p>O cliente comemorou nas redes e fez questão de agradecer ao time da Juk, especialmente à head do
+              time, nossa diva Joanna Holthausen.</p>
+
+            <div class="callout">
+              <h4>Fica o reconhecimento</h4>
+              <p>É o tipo de vitória que começa muito antes da defesa, com um documento escrito para proteger o
+                negócio quando ele mais precisa. Parabéns, time!</p>
+            </div>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-denuncia-arquivada.html" data-titulo="Contrato bem-feito, denúncia arquivada" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+
+          <article class="artigo">
+            <h3 class="titulo">Outubro Rosa leva conversa sobre prevenção para dentro da Juk</h3>
+
+            <figure class="photo card" style="--ar: 16 / 9">
+              <img src="../../imagens/outubro-rosa.webp" alt="Palestra de Outubro Rosa na Juk Cattani" onerror="this.style.display='none'">
+              <figcaption>Palestra “A prevenção é o treino para a Vida”, com voluntárias da Rede Feminina de Combate ao Câncer de Balneário Camboriú.</figcaption>
+            </figure>
+
+            <p>Em 13 de outubro, a Juk recebeu a palestra “A prevenção é o treino para a Vida”, sobre câncer de
+              mama e do colo do útero. Conduzida por Juliane e Jane, voluntárias da Rede Feminina de Combate ao
+              Câncer de Balneário Camboriú, a conversa reuniu cerca de 40 colaboradores, no auditório do 22º andar
+              e remotamente.</p>
+
+            <p>As palestrantes abordaram a importância do diagnóstico precoce, do autoconhecimento das mamas e da
+              atenção a sinais como nódulos, alterações na pele, secreção e mudanças no formato.</p>
+
+            <p>Também reforçaram os exames de rotina, como a mamografia conforme orientação médica, e hábitos de
+              prevenção: alimentação equilibrada, atividade física e redução do consumo de álcool e cigarro. Ao
+              final, apresentaram os serviços gratuitos da Rede Feminina à comunidade.</p>
+
+            <p>Organizada por Bruna Thamires, coordenadora Administrativa, Financeira e de Gestão de Pessoas, a
+              ação foi bem avaliada pelos participantes, que destacaram o acolhimento das palestrantes e pediram
+              mais encontros.</p>
+
+            <div class="pull">
+              <p>“Se uma única pessoa saiu dali decidida a marcar seus exames, a ação já valeu a pena.”</p>
+              <span>Bruna Thamires · Coordenação Administrativa, Financeira e de Gestão de Pessoas</span>
+            </div>
+
+            <p>A proposta é dar mais espaço à conscientização no calendário de bem-estar da Juk. O Novembro Azul,
+              voltado à saúde do homem, já está nos planos, e as sugestões recebidas no formulário de avaliação
+              ajudarão a definir os temas do próximo ano.</p>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-outubro-rosa.html" data-titulo="Outubro Rosa leva conversa sobre prevenção para dentro da Juk" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="block">
+            <h5>O plano que fez o caixa respirar</h5>
+            <ul class="lista">
+              <li>Contratos revistos, com <b>cobrança por módulo</b></li>
+              <li>Multa ajustada aos parâmetros do Judiciário</li>
+              <li><b>Mutirão de cobrança</b> e acompanhamento semanal</li>
+              <li>Sentenças procedentes e bloqueio de contas</li>
+            </ul>
+          </div>
+          <div class="block">
+            <h5>Outubro Rosa: sinais de atenção</h5>
+            <ul class="lista">
+              <li>Nódulos</li>
+              <li>Alterações na pele</li>
+              <li>Secreção</li>
+              <li>Mudanças no formato</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="editoria" id="a-juk-ouviu">
+      <div class="editoria-head">
+        <h2>A Juk Ouviu</h2>
+        <p>O que o time trouxe, e o que já mudou por causa disso.</p>
+      </div>
+
+      <div class="conteudo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">Mapa da jornada do cliente orienta melhorias na Assessoria Ativa</h3>
+
+<p>O Relacionamento mapeou a experiência dos clientes da Assessoria Ativa, do primeiro contato nas
+              redes sociais à renovação ou saída. São 50 pontos de contato em seis áreas: 37 visíveis ao
+              assessorado e 13 nos bastidores. O documento identifica responsáveis, canais, prazos e dificuldades,
+              com atenção às passagens entre equipes, quando informações sobre o cliente podem se perder.</p>
+
+            <p>Liderado por Tatiana Cotrim, o trabalho contou com Janaína Amorim, da Controladoria, na extração de
+              dados do EasyJur e reunião dos POPs, e teve acompanhamento de Eduardo Matzenbacher, diretor de
+              Operações, e Gabriel Bellini, coordenador de Relações com o Mercado.</p>
+
+            <p>Apresentado em outubro, o mapa apontou <b>21 oportunidades de melhoria. Nove viraram metas para o
+              último trimestre do ano, e quatro já foram concluídas:</b></p>
+
+            <div class="callout">
+              <h4>Já concluídas</h4>
+              <ul>
+                <li><b>Saída organizada:</b> procedimento definido, com prazo total e passo a passo para o
+                  cliente.</li>
+                <li><b>Relatório ativo:</b> cobertura medida, alcançando quase todos os assessorados com processo
+                  judicial a cada dois meses.</li>
+                <li><b>Renovação com mais contexto:</b> Stephanie Molina, de Relações com o Mercado, passou a
+                  receber pesquisas de satisfação e atualizações dos clientes ao longo do ano.</li>
+                <li><b>Atenção ao baixo uso:</b> identificação dos assessorados que pouco utilizam a assessoria,
+                  perfil com maior risco de não renovar, para acompanhamento próximo.</li>
+              </ul>
+            </div>
+
+            <p>Até o fim do ano, o time prepara os POPs do Raio-X Trabalhista, do Pack LGPD e do Relatório Ativo
+              dos Assessorados, para registrar as etapas dessas entregas e criar indicadores de controle.</p>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-mapa-da-jornada.html" data-titulo="Mapa da jornada do cliente orienta melhorias na Assessoria Ativa" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="block">
+            <h5>O mapa em números</h5>
+            <div class="stats">
+              <div class="stat"><b>50</b><span>pontos de contato em seis áreas</span></div>
+              <div class="stat"><b>37</b><span>visíveis ao assessorado, e 13 nos bastidores</span></div>
+              <div class="stat"><b>21</b><span>oportunidades de melhoria</span></div>
+              <div class="stat"><b>9 → 4</b><span>viraram metas do trimestre, e quatro já foram concluídas</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="editoria" id="elogios">
+      <div class="editoria-head">
+        <h2>Elogios do Mês</h2>
+        <p>Quem os clientes fizeram questão de lembrar pelo nome.</p>
+      </div>
+
+      <div class="conteudo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">Elogios de outubro</h3>
+
+            <figure class="photo card" style="--ar: 2000 / 1414">
+              <img src="../../imagens/ranking-elogios-outubro.webp" alt="Ranking individual de menções de outubro" onerror="this.style.display='none'">
+              <figcaption>Pódio e ranking individual de menções em outubro.</figcaption>
+            </figure>
+
+            <p>Em outubro, os clientes registraram 57 elogios ao nosso time. Foram 47 com nome e sobrenome e mais
+              10 para a Equipe Juk como um todo.</p>
+
+            <p>No pódio, a advogada Gabriela Saling lidera com 10 menções, seguida pela Joanna Holthausen, com 8, e
+              pela Rafaela Martins, com 6. Mas o gráfico mostra mais do que o pódio: são 16 pessoas lembradas pelo
+              nome, em áreas diferentes do escritório. Cada menção é um cliente que parou para dizer que fez
+              diferença.</p>
+
+            <div class="callout">
+              <h4>O pódio de outubro</h4>
+              <ul>
+                <li><b>1º · Gabriela Saling</b> — 10 menções</li>
+                <li><b>2º · Joanna Holthausen</b> — 8 menções</li>
+                <li><b>3º · Rafaela Martins</b> — 6 menções</li>
+              </ul>
+            </div>
+
+            <p>Parabéns a todos. É no dia a dia de cada um que a gente luta pelos negócios mais valiosos e
+              respeitados da harmonização.</p>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-elogios-de-outubro.html" data-titulo="Elogios de outubro" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="block">
+            <h5>Outubro em números</h5>
+            <div class="stats">
+              <div class="stat"><b>57</b><span>elogios registrados pelos clientes</span></div>
+              <div class="stat"><b>47</b><span>com nome e sobrenome</span></div>
+              <div class="stat"><b>10</b><span>para a Equipe Juk como um todo</span></div>
+              <div class="stat"><b>16</b><span>pessoas lembradas pelo nome</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="editoria" id="aniversariantes">
+      <div class="editoria-head">
+        <h2>Feliz aniversário pra quem faz a Juk ser a Juk</h2>
+        <p>Aniversariantes de outubro.</p>
+      </div>
+
+      <div class="conteudo solo">
+        <div>
+          <p class="intro-aniv">Outubro foi intenso por vários motivos, e um dos melhores foi ver tanta gente
+            querida completando mais um ano de vida com a gente. Os aniversariantes do mês são:</p>
+
+          <div class="aniversariantes">
+            <div class="pessoa">
+              <div class="top">
+                <span class="av">TM<img src="../../imagens/pessoas/thayse-mattei.webp" alt="" onerror="this.style.display='none'"></span>
+                <div><b>Thayse Varmeling Mattei</b><span class="data">02/10 · Home</span></div>
+              </div>
+              <p>Tem a leitura como refúgio e a academia como rotina, e leva essa mesma dedicação pra advocacia. Uma combinação rara de estudo, força e constância, dentro e fora do escritório.</p>
+            </div>
+            <div class="pessoa">
+              <div class="top">
+                <span class="av">TR<img src="../../imagens/pessoas/theivison-rocha.webp" alt="" onerror="this.style.display='none'"></span>
+                <div><b>Theivison Vieira Lopes Rocha</b><span class="data">08/10 · ATP</span></div>
+              </div>
+              <p>Faz parte do time do ATP, cuidando à distância da vigilância sanitária dos clientes lá de Maceió. Entre uma série na academia e um pagode pra relaxar, ainda sobra energia pra ajudar todo mundo que precisa. É aquele tipo de pessoa que nunca deixa ninguém na mão quando bate a dúvida.</p>
+            </div>
+            <div class="pessoa">
+              <div class="top">
+                <span class="av">EM<img src="../../imagens/pessoas/eduardo-matzenbacher.webp" alt="" onerror="this.style.display='none'"></span>
+                <div><b>Eduardo Matzenbacher</b><span class="data">21/10 · Diretoria</span></div>
+              </div>
+              <p>Nosso gestor de operações, que corre atrás de resultado com a mesma intensidade de quem sabe que Fórmula 1 se vence nos detalhes e não só na velocidade. É o cara que organiza os bastidores da Juk, e se dependermos dele, sempre cruzaremos a linha de chegada.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="editoria" id="voz-do-time">
+      <div class="editoria-head">
+        <h2>Voz do Time</h2>
+        <p>Carta da editora.</p>
+      </div>
+
+      <div class="conteudo solo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">Esse espaço quer o seu nome</h3>
+
+            <p>Esse mês eu custei a começar a escrever o nosso jornal interno, e olha que essa é uma das partes do
+              trabalho de que eu mais gosto, mas me desanimou ver tão poucas pautas chegando de um time que eu sei
+              que tem tanto pra contar.</p>
+
+            <p>Eu tenho uma hipótese, e ela é também uma confissão, porque é assim que eu me sinto: a gente passa o
+              dia fazendo as coisas funcionarem, e quando chega a hora de compartilhar não vê necessidade, porque
+              na nossa cabeça, só fizemos o nosso trabalho.</p>
+
+            <p>É frustrante se dedicar a algo e sentir que passou batido. Só que o mais frustrante de tudo é
+              perceber que, às vezes, passa batido até por nós mesmos.</p>
+
+            <p>Foi pra dar espaço a essas histórias que o Zine nasceu. Pra contar da skill que salvou alguém do
+              time de um B.O.zão, do atendimento que virou elogio, da vitória que abriu caminho pra outras pessoas
+              vencerem também.</p>
+
+            <div class="pull">
+              <p>“Não espere alguém perceber, porque o mundo raramente funciona assim.”</p>
+            </div>
+
+            <p>Conte uma conquista sua, reconheça um colega, divida algo que aprendeu. A gente merece ter orgulho
+              do que faz e falar sobre isso sem sentir que está se exibindo. E contar a história de alguém do time
+              pode ser o primeiro passo pra gente reconhecer o próprio papel também.</p>
+
+            <p>Por isso, na próxima edição, manda a sua pauta. Conta do seu jeito por aqui:
+              <a href="https://jukcattani.com.br/pautas/" target="_blank" rel="noopener">jukcattani.com.br/pautas</a>.</p>
+
+            <p>O Zine é nosso. E a gente quer muito colocar cada vez mais nomes nessas páginas.</p>
+
+            <div class="assina-carta">
+              <p style="margin:0 0 6px">Com carinho,</p>
+              <b>Dani Sisnandes</b>
+              <small>Coordenadora de Comunicação e Marketing da Juk e editora do Zine Juk</small>
+            </div>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-esse-espaco-quer-o-seu-nome.html" data-titulo="Esse espaço quer o seu nome" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div>
+        <h5>Tem pauta para a Edição #03?</h5>
+        <p>Conta pra gente: uma conquista de bastidor, uma boa notícia do seu núcleo ou alguém que merece um
+          "aí tu veio". Envie pela <a href="https://jukcattani.com.br/pautas/" target="_blank" rel="noopener">página de pautas</a>.</p>
+      </div>
+      <a class="btn" href="index.html">Voltar para a capa</a>
+    </section>
+
+    <footer>
+      <span>ZINE JUK · Edição #02 · Outubro de 2026</span>
+      <span>Jornal interno da Juk Cattani</span>
+    </footer>
+
+  </div>
+
+  <script>
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('.share') : null;
+      if (!b) return;
+      var url = b.getAttribute('data-url');
+      var titulo = b.getAttribute('data-titulo') || document.title;
+      if (navigator.share) {
+        navigator.share({ title: titulo, url: url }).catch(function () { });
+        return;
+      }
+      var ok = function () {
+        b.classList.add('ok');
+        setTimeout(function () { b.classList.remove('ok'); }, 1600);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(ok, function () { window.prompt('Copie o link:', url); });
+      } else {
+        window.prompt('Copie o link:', url);
+      }
+    });
+  </script>
+
+</body>
+
+</html>

@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ZINE JUK — Edição #02 completa</title>
+  <title>ZINE JUK — Edição #03 completa</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -731,70 +731,110 @@
       margin: -6px 0 22px;
     }
 
-    .rostos {
-      list-style: none;
-      margin: 6px 0 26px;
-      padding: 0;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 18px 14px;
-    }
-
-    .rostos li {
-      width: 120px;
-      text-align: center;
-      font-size: 11.5px;
-      line-height: 1.4;
+    .credito {
+      font-size: 12px;
       color: var(--muted);
+      margin: -4px 0 18px;
     }
 
-    .rostos .av {
-      width: 76px;
-      height: 76px;
-      margin: 0 auto 9px;
-      border-radius: 50%;
-      background: var(--navy);
-      color: var(--gold);
+    .dupla {
       display: grid;
-      place-items: center;
-      font-size: 18px;
-      font-weight: 700;
-      position: relative;
-      overflow: hidden;
-      border: 3px solid var(--gold-soft);
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 0 0 22px;
     }
 
-    .rostos .av img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
+    .dupla .photo {
+      margin: 0;
     }
 
-    .rostos b {
+    @media (max-width: 640px) {
+      .dupla {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 8px;
+      margin: 6px 0 26px;
+    }
+
+    .galeria a {
       display: block;
-      font-size: 13px;
+      overflow: hidden;
+      border-radius: 4px;
+      background: var(--navy);
+    }
+
+    .galeria img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: center 30%;
+      transition: transform .3s;
+    }
+
+    .galeria a:hover img {
+      transform: scale(1.04);
+    }
+
+    .artigo .aniversariantes {
+      grid-template-columns: repeat(2, 1fr);
+      margin: 6px 0 22px;
+    }
+
+    .artigo .aniversariantes .av {
+      width: 64px;
+      height: 64px;
+      font-size: 16px;
+      border: 2px solid var(--gold-soft);
+    }
+
+    @media (max-width: 900px) {
+      .artigo .aniversariantes {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .pessoa .fala {
+      font-style: italic;
       color: var(--navy-deep);
+      margin-top: 8px;
     }
 
-    .assina-carta {
-      margin-top: 26px;
-      padding-top: 16px;
-      border-top: 1px solid var(--rule);
+    .link-box {
+      display: block;
+      text-decoration: none;
+      color: inherit;
     }
 
-    .assina-carta b {
+    .link-box b {
       display: block;
       font-family: 'Fraunces', serif;
-      font-size: 19px;
+      font-size: 17px;
+      line-height: 1.3;
       color: var(--navy-deep);
+      margin-bottom: 6px;
     }
 
-    .assina-carta small {
+    .link-box span {
       font-size: 12.5px;
       color: var(--muted);
+    }
+
+    .link-box em {
+      display: inline-block;
+      margin-top: 10px;
+      font-style: normal;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--navy-deep);
+      border-bottom: 2px solid var(--gold);
     }
   </style>
 </head>
@@ -804,8 +844,8 @@
 
     <div class="strip">
       <span>Circulação interna · Juk Cattani</span>
-      <span class="gold">Edição #02 — Outubro / 2026</span>
-      <span><a href="edicoes/01/index.html" style="color:inherit">Edição anterior: #01</a></span>
+      <span class="gold">Edição #03 — Novembro / 2026</span>
+      <span><a href="edicoes/02/index.html" style="color:inherit">Edição anterior: #02</a></span>
     </div>
 
     <header class="masthead">
@@ -816,338 +856,47 @@
     <nav>
       <a href="index.html">Capa</a>
       <a href="materia.html">Voz do Time</a>
-      <a href="#prova-de-bastidor">Prova de Bastidor</a>
-      <a href="#collab">Collab do Mês</a>
-      <a href="#ai-tu-veio">Aí Tu Veio</a>
       <a href="#movimento">Movimento Juk</a>
+      <a href="#prova-de-bastidor">Prova de Bastidor</a>
       <a href="#a-juk-ouviu">A Juk Ouviu</a>
+      <a href="#collab">Collab do Mês</a>
       <a href="#elogios">Elogios do Mês</a>
-      <a href="#aniversariantes">Aniversariantes</a>
+      <a href="#confra">Confra</a>
+      <a href="#cattaverso">Cattaverso</a>
     </nav>
 
     <section class="sumario">
       <h2>Nesta edição</h2>
-      <p>Edição #02 · Outubro de 2026</p>
+      <p>Edição #03 · Novembro de 2026</p>
       <ol>
-        <li><a href="materia.html">Por que alguém escolheria você?</a>
+        <li><a href="materia.html">HOFTV e a decisão de ter mídia própria</a>
           <small>— Voz do Time</small>
         </li>
-        <li><a href="#prova-de-bastidor">Juk After: porque o problema não espera o horário comercial</a>
-          <small>— Prova de Bastidor</small>
-        </li>
-        <li><a href="#collab">Boas-vindas à Juk com nova cara</a>
-          <small>— Collab do Mês</small>
-        </li>
-        <li><a href="#ai-tu-veio">Assessoria Ativa prepara o primeiro contato e treinamento de IA agiliza o Relacionamento</a>
-          <small>— Aí Tu Veio</small>
-        </li>
-        <li><a href="#movimento">O caixa que voltou a respirar, a denúncia arquivada e o Outubro Rosa</a>
+        <li><a href="#movimento">Juk Cattani vence Record e Russomanno no TJSP</a>
           <small>— Movimento Juk</small>
         </li>
-        <li><a href="#a-juk-ouviu">Mapa da jornada do cliente orienta melhorias na Assessoria Ativa</a>
+        <li><a href="#prova-de-bastidor">Sucesso do Cliente e o novo formato do Juk After</a>
+          <small>— Prova de Bastidor</small>
+        </li>
+        <li><a href="#a-juk-ouviu">Juk Cattani investe em lideranças e começa 2027 com programa de formação</a>
           <small>— A Juk Ouviu</small>
         </li>
-        <li><a href="#elogios">Elogios de outubro: 57 registros e 16 pessoas lembradas pelo nome</a>
+        <li><a href="#collab">Recesso com tranquilidade: plantão para as urgências dos clientes</a>
+          <small>— Collab do Mês</small>
+        </li>
+        <li><a href="#voz-do-time">Boas-vindas a quem chegou em novembro</a>
+          <small>— Voz do Time</small>
+        </li>
+        <li><a href="#elogios">Elogios de novembro</a>
           <small>— Elogios do Mês</small>
         </li>
-        <li><a href="#aniversariantes">Feliz aniversário pra quem faz a Juk ser a Juk</a>
-          <small>— Aniversariantes</small>
+        <li><a href="#confra">Confra Juk Cattani 2026: celebração e homenagens</a>
+          <small>— Confra</small>
         </li>
-        <li><a href="#voz-do-time">Esse espaço quer o seu nome</a>
-          <small>— Carta da editora</small>
+        <li><a href="#cattaverso">1 ano de João, Resguardia Experience e o Fim do Caos da ADVM</a>
+          <small>— Cattaverso</small>
         </li>
       </ol>
-    </section>
-
-    <section class="editoria" id="prova-de-bastidor">
-      <div class="editoria-head">
-        <h2>Prova de Bastidor</h2>
-        <p>Conquista de bastidor, com prova e técnica.</p>
-      </div>
-
-      <div class="conteudo">
-        <div>
-          <article class="artigo">
-            <h3 class="titulo">Juk After: porque o problema não espera o horário comercial</h3>
-
-            <p class="linha-fina">Novo plantão cobre noites e fins de semana para que quem procura a Juk seja
-              atendido na hora em que precisa.</p>
-
-            <figure class="photo card" style="--ar: 16 / 9">
-              <img src="imagens/juk-after.webp" alt="Time que se reveza no plantão do Juk After" onerror="this.style.display='none'">
-              <figcaption>Time que se reveza no plantão do Juk After.</figcaption>
-            </figure>
-
-            <p>Quem chama a Juk pelo WhatsApp costuma chegar com o interesse lá em cima. Viu um post no Instagram
-              ou um anúncio e resolveu perguntar na hora. Entre janeiro e agosto, mais de mil pessoas procuraram o
-              escritório assim, por iniciativa própria. Boa parte dessas mensagens chega à noite e nos fins de
-              semana, fora do horário comercial, e acabava esperando o próximo expediente para receber resposta.</p>
-
-            <p>O padrão apareceu numa leitura de quase 3 mil conversas do Digisac feita pelo marketing e levada ao
-              Comitê de Receita. Diretoria, comercial e administração assumiram a tarefa de estruturar um sistema
-              de plantão, que já vem mostrando resultado.</p>
-
-            <h4>Como funciona</h4>
-
-            <p>O plantão funciona de segunda a sexta, das 18h às 22h, e em período integral aos sábados e domingos.
-              O time se reveza em rodízio, e quem está de plantão atende o lead na hora, entende o caso e já agenda
-              a reunião com o especialista. Assim a conversa começa enquanto a dúvida ainda está fresca, e o lead
-              chega à reunião qualificado e com horário marcado.</p>
-
-            <p>Em pouco mais de um mês de teste, o Juk After gerou a venda de duas assessorias e de um pacote de
-              documentos, em conversas que começaram em horários nos quais a mensagem antes ficaria parada até o
-              dia seguinte.</p>
-
-            <div class="pull">
-              <p>“É um programa que já apresentou resultado a curto prazo, principalmente no que concerne ao
-                atendimento aos finais de semana, que impactaram na contratação de duas assessorias ainda neste
-                mês.”</p>
-              <span>Gabriel Bellini · Head de Relações com o Mercado</span>
-            </div>
-
-            <p>Por trás de cada mensagem que chega às nove da noite ou num domingo, quase sempre existe alguém com
-              uma preocupação real, que não escolhe hora para aparecer. Para a Juk, responder nesse momento é uma
-              forma de dizer a essa pessoa que o problema dela foi ouvido.</p>
-
-            <p>O próximo passo é acompanhar o plantão ao longo dos meses e entender como ele muda a experiência de
-              quem procura a gente fora do expediente.</p>
-
-            <div class="share-fim">
-              <span>Compartilhar</span>
-              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-juk-after.html" data-titulo="Juk After: porque o problema não espera o horário comercial" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
-            </div>
-          </article>
-        </div>
-
-        <aside>
-          <div class="block">
-            <h5>Como funciona o plantão</h5>
-            <ul class="lista">
-              <li><b>Segunda a sexta:</b> das 18h às 22h</li>
-              <li><b>Sábados e domingos:</b> período integral</li>
-              <li><b>Rodízio</b> entre o time do comercial</li>
-              <li>Quem está de plantão atende, entende o caso e <b>já agenda a reunião</b></li>
-            </ul>
-          </div>
-          <div class="block">
-            <h5>Juk After em números</h5>
-            <div class="stats">
-              <div class="stat"><b>+1 mil</b><span>pessoas procuraram a Juk pelo WhatsApp entre janeiro e agosto</span></div>
-              <div class="stat"><b>~3 mil</b><span>conversas do Digisac analisadas pelo marketing</span></div>
-              <div class="stat"><b>2 + 1</b><span>assessorias e pacote de documentos vendidos em pouco mais de um mês</span></div>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="editoria" id="collab">
-      <div class="editoria-head">
-        <h2>Collab do Mês</h2>
-        <p>Quando áreas diferentes se juntam para construir algo novo.</p>
-      </div>
-
-      <div class="conteudo">
-        <div>
-          <article class="artigo">
-            <h3 class="titulo">Boas-vindas à Juk com nova cara</h3>
-
-            <figure class="photo card" style="--ar: 16 / 9">
-              <img src="imagens/boas-vindas.webp" alt="Página de boas-vindas dos novos assessorados da Juk" onerror="this.style.display='none'">
-              <figcaption>A nova página de boas-vindas que o assessorado recebe logo após a venda.</figcaption>
-            </figure>
-
-            <p>Uma mudança muito esperada já está em atividade: a reestruturação das boas-vindas dos novos
-              assessorados da Juk, feita pelo Relacionamento, com o suporte do Marketing.</p>
-
-            <p>Agora, logo após o fechamento da venda, o cliente recebe acesso a uma página com material de
-              boas-vindas para orientar os primeiros passos e esclarecer dúvidas, preenchendo o intervalo até a
-              reunião inicial.</p>
-
-            <p>A etapa ganhou fluxo e agenda próprios. Desde o primeiro dia, o assessorado conhece o canal do
-              Relacionamento, facilitando os próximos contatos, como relatórios, comunicados e pesquisas.</p>
-
-            <p>A mudança faz parte das melhorias identificadas no mapa da jornada do cliente. Para Tatiana Cotrim,
-              head de Relacionamento, esses ajustes reforçam os controles internos e:</p>
-
-            <div class="pull">
-              <p>“Podem fazer grande diferença na percepção dos nossos assessorados sobre os serviços e sobre o
-                valor que entregamos.”</p>
-              <span>Tatiana Cotrim · Head de Relacionamento</span>
-            </div>
-
-            <div class="share-fim">
-              <span>Compartilhar</span>
-              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-boas-vindas.html" data-titulo="Boas-vindas à Juk com nova cara" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
-            </div>
-          </article>
-        </div>
-
-        <aside>
-          <div class="block">
-            <h5>Quem fez</h5>
-            <ul class="lista">
-              <li><b>Relacionamento</b> — reestruturação das boas-vindas</li>
-              <li><b>Marketing</b> — suporte na página e no material</li>
-            </ul>
-          </div>
-          <div class="block">
-            <h5>O que muda</h5>
-            <ul class="lista">
-              <li>Página de boas-vindas <b>logo após a venda</b></li>
-              <li>Fluxo e agenda próprios até a reunião inicial</li>
-              <li>Canal do Relacionamento conhecido <b>desde o primeiro dia</b></li>
-            </ul>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="editoria" id="ai-tu-veio">
-      <div class="editoria-head">
-        <h2>Aí Tu Veio</h2>
-        <p>Celebra quem resolveu algo fora da própria função, evitou um perrengue ou teve uma iniciativa que merece ser exaltada.</p>
-      </div>
-
-      <div class="conteudo">
-        <div>
-          <article class="artigo">
-            <h3 class="titulo">Assessoria Ativa da Juk passa a preparar advogados para o primeiro contato com o cliente</h3>
-
-            <figure class="photo card" style="--ar: 4 / 3">
-              <img src="imagens/assessoria-ativa.webp" alt="Integrantes do squad Assessoria Ativa diante da janela do escritório" onerror="this.style.display='none'">
-              <figcaption>Squad Assessoria Ativa.</figcaption>
-            </figure>
-
-            <p>Desde outubro, os advogados da Juk Cattani chegam à primeira conversa com um cliente novo já sabendo
-              com quem vão falar. A Assessoria Ativa implantou um procedimento que não existia até então: a cada
-              cliente que entra, o grupo dos advogados recebe um resumo com o perfil da clínica, o cenário atual do
-              negócio e os pontos de atenção para cada núcleo. A iniciativa é conduzida por Janaína Amorim, líder
-              do squad Assessoria Ativa.</p>
-
-            <p>A mudança surgiu de uma lacuna percebida no dia a dia. Na reunião inicial, o time preenche com o
-              cliente uma ficha de anamnese, que fica salva na pasta dele, mas nem sempre os advogados consultavam
-              o documento antes do primeiro contato. A partir de uma sugestão do diretor de operações, Eduardo
-              Matzenbacher, Janaína montou com a analista jurídica Anyelle Mendes um modelo de mensagem que reúne
-              o essencial de cada cliente.</p>
-
-            <p>O resumo mostra quem são os profissionais da clínica, como ela está estruturada, quais desafios
-              enfrenta e o que cada núcleo deve priorizar. Também indica o canal de contato e o advogado
-              responsável.</p>
-
-            <h4>O que muda para os núcleos</h4>
-
-            <ul class="rostos">
-              <li><span class="av">AM<img src="imagens/pessoas/anyelle-mendes.webp" alt="" onerror="this.style.display='none'"></span><b>Anyelle Mendes</b>Analista jurídica</li>
-              <li><span class="av">AB<img src="imagens/pessoas/ana-bittencourt.webp" alt="" onerror="this.style.display='none'"></span><b>Ana Bittencourt</b>Líder · Velozes e Furiosos</li>
-              <li><span class="av">MB<img src="imagens/pessoas/monique-bitencourt.webp" alt="" onerror="this.style.display='none'"></span><b>Monique Bitencourt</b>Advogada · ATP</li>
-              <li><span class="av">BV<img src="imagens/pessoas/brunna-viana.webp" alt="" onerror="this.style.display='none'"></span><b>Brunna Viana</b>Advogada · ATP</li>
-              <li><span class="av">GQ<img src="imagens/pessoas/gabriela-saling.webp" alt="" onerror="this.style.display='none'"></span><b>Gabriela Saling Queiroz</b>Advogada · ATP</li>
-              <li><span class="av">MG<img src="imagens/pessoas/maite-guerra.webp" alt="" onerror="this.style.display='none'"></span><b>Maitê Guerra</b>Líder · ATP</li>
-            </ul>
-
-            <p>Para Ana Bittencourt, advogada líder do núcleo Velozes e Furiosos, o resumo não substitui a escuta,
-              mas encurta o caminho. “Cada cliente é bem complexo e a gente precisa ouvir ele para entender mais
-              profundamente, mas o resumo dá um panorama e prepara os advogados para o primeiro contato”,
-              afirma.</p>
-
-            <p>No núcleo ATP, a advogada Monique Bitencourt destaca o quanto conhecer o perfil do cliente pesa na
-              comunicação. Para ela, o resumo “é genial, porque passa para nós advogados um panorama bem amplo de
-              quais os perfis dos clientes, o que eles esperam, como cada um reage”. Segundo Monique, com os
-              clientes novos que chegaram ao núcleo desde então, “tudo fluiu perfeitamente na comunicação e na
-              entrega dos serviços”.</p>
-
-            <p>Brunna Viana, também do ATP, conta que o resumo fez diferença no atendimento de um cliente que
-              exigia retornos rápidos. Ao ler o perfil, soube que eram pessoas diretas e práticas, e ajustou a
-              abordagem. “Eu não perdi muito tempo na apresentação e primeiro contato, como sempre faço com os
-              clientes, já fui direto ao ponto. Isso com certeza deu uma boa impressão a eles, sabendo que todo
-              escritório teve conhecimento de quem e como são”, diz.</p>
-
-            <div class="pull">
-              <p>“Eu sempre dou uma lida em todos os resumos, mesmo de outros núcleos. Para mim, é muito importante
-                saber o perfil total de nossos clientes e como está o panorama de nossos atendidos, ajuda a
-                entender, inclusive, como está nosso mercado!”</p>
-              <span>Brunna Viana · Advogada do núcleo ATP</span>
-            </div>
-
-            <p>Do mesmo núcleo, a advogada Gabriela Saling Queiroz conta que o resumo ajudou na elaboração de
-              termos para uma clínica cuja proprietária é bastante exigente e tem preferências muito específicas em
-              relação aos documentos. Pelo resumo, ela pôde entender o momento da clínica, suas particularidades e
-              o cuidado necessário na elaboração dos materiais. “Com essas informações prévias, conseguimos
-              direcionar melhor o trabalho, ter mais clareza sobre o que o cliente espera e oferecer um atendimento
-              mais alinhado à sua realidade, evitando abordagens genéricas”, afirma.</p>
-
-            <p>A líder do núcleo ATP, Maitê Guerra, resume a recepção da iniciativa: “Amei e já elogiei as meninas
-              pela iniciativa.”</p>
-
-            <div class="share-fim">
-              <span>Compartilhar</span>
-              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-assessoria-ativa.html" data-titulo="Assessoria Ativa da Juk passa a preparar advogados para o primeiro contato com o cliente" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
-            </div>
-          </article>
-
-          <article class="artigo">
-            <h3 class="titulo">Conhecimento compartilhado em treinamento agiliza rotina do Relacionamento</h3>
-
-            <figure class="photo">
-              <img src="imagens/tati-cotrim.webp" alt="Tatiana Cotrim, head de Relacionamento" onerror="this.style.display='none'">
-              <figcaption>Tatiana Cotrim, head de Relacionamento.</figcaption>
-            </figure>
-
-            <p>O treinamento interno “Claude aplicado à advocacia”, conduzido por Tammy Silva dos Santos em 24 de
-              setembro, já trouxe melhorias para o time de Relacionamento. A equipe aplicou o que aprendeu para
-              simplificar a produção de auditorias e relatórios e reduzir o retrabalho com formatação.</p>
-
-            <p>Antes, os documentos passavam por várias revisões para ajustar o padrão e facilitar a leitura.
-              Agora, o time reúne os materiais e recebe uma versão já estruturada, com mais tempo para se dedicar
-              ao conteúdo.</p>
-
-            <div class="pull">
-              <p>“Otimizou o tempo do time reunindo tudo o que costumamos fazer nesse tipo de tarefa.”</p>
-              <span>Tatiana Cotrim · Head de Relacionamento</span>
-            </div>
-
-            <p>A mudança foi viabilizada pela criação de três skills no Claude, que padronizam tarefas
-              recorrentes. A última delas também poderá ser utilizada por outras equipes do escritório para
-              organizar falas, compromissos e encaminhamentos, ampliando o alcance do aprendizado
-              compartilhado.</p>
-
-            <div class="callout">
-              <h4>As três skills</h4>
-              <ul>
-                <li>Auditoria de casos</li>
-                <li>Relatório mensal da CIC (Central de Inteligência do Cliente)</li>
-                <li>Relatório de reuniões, que pode ser usado por outras equipes</li>
-              </ul>
-            </div>
-
-            <div class="share-fim">
-              <span>Compartilhar</span>
-              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-treinamento-claude.html" data-titulo="Conhecimento compartilhado em treinamento agiliza rotina do Relacionamento" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
-            </div>
-          </article>
-        </div>
-
-        <aside>
-          <div class="block">
-            <h5>Nesta editoria</h5>
-            <ul class="lista">
-              <li><b>Assessoria Ativa</b> — resumo do cliente antes do primeiro contato</li>
-              <li><b>Relacionamento</b> — três skills no Claude para auditorias e relatórios</li>
-            </ul>
-          </div>
-          <div class="block">
-            <h5>O que o resumo traz</h5>
-            <ul class="lista">
-              <li>Quem são os profissionais da clínica</li>
-              <li>Como ela está estruturada</li>
-              <li>Quais desafios enfrenta</li>
-              <li>O que cada núcleo deve priorizar</li>
-              <li>Canal de contato e advogado responsável</li>
-            </ul>
-          </div>
-        </aside>
-      </div>
     </section>
 
     <section class="editoria" id="movimento">
@@ -1159,140 +908,205 @@
       <div class="conteudo">
         <div>
           <article class="artigo">
-            <h3 class="titulo">Quando o caixa volta a respirar graças à Juk</h3>
+            <h3 class="titulo">Juk Cattani vence Record e Russomanno no TJSP e garante a retirada de reportagem do ar</h3>
 
-            <p class="linha-fina">Um plano de ação construído a partir de uma conversa franca devolveu fôlego
-              financeiro a um cliente e mostra como o olhar da Juk alcança a saúde do negócio.</p>
+            <p class="linha-fina">A nossa pitbull Ana Bittencourt consegue indenização a uma cliente da Juk exposta
+              pela Patrulha do Consumidor.</p>
 
+            <figure class="photo card" style="--ar: 6000 / 3376">
+              <img src="imagens/ana-record-russomanno.webp" alt="Ana Bittencourt, advogada líder do núcleo Velozes e Furiosos" onerror="this.parentNode.style.display='none'">
+              <figcaption>Ana Bittencourt, advogada líder do núcleo Velozes e Furiosos.</figcaption>
+            </figure>
+
+            <p>Uma das vitórias que fizeram o time vibrar no mês de novembro veio do Tribunal de Justiça de São
+              Paulo. Em ação conduzida pela advogada Ana Bittencourt, líder do núcleo Velozes e Furiosos, o
+              apresentador Celso Russomanno e a Record foram condenados a indenizar uma profissional cliente da Juk
+              e sua clínica. Mais do que isso, a Justiça determinou a retirada da reportagem do ar.</p>
+
+            <p>Tudo começou quando uma paciente, insatisfeita com o resultado de uma harmonização, acionou o
+              programa Patrulha do Consumidor enquanto ainda conversava com a profissional pelo WhatsApp. A equipe
+              foi até a clínica e gravou por cerca de 40 minutos, mesmo com a recusa da profissional.</p>
+
+            <p>Em primeiro grau, a Justiça entendeu que prevalecia a liberdade de imprensa. Ana recorreu, e no
+              segundo grau a decisão virou. A paciente também processou a profissional e perdeu nas duas
+              instâncias: segundo o tribunal, as conversas entre as duas mostravam um resultado positivo, e as
+              queixas só surgiram depois da exposição no programa.</p>
+
+            <p>Ana conduziu o caso sozinha, do início ao fim. Segundo ela, o que fez a diferença foi a atenção
+              máxima à cliente, a atuação 24 horas por dia antes mesmo do processo, as notificações extrajudiciais
+              e uma comunicação clara, dura e assertiva. “Estratégia e coragem fizeram com que esse caso desse
+              certo”, afirma.</p>
+
+            <div class="pull">
+              <p>“Essa decisão é um divisor e o principal não foi ganhar dano moral, foi conseguir que ela fosse removida do ar.”</p>
+              <span>Ana Bittencourt · Advogada líder do núcleo Velozes e Furiosos</span>
+            </div>
+
+            <p>Para Ana, a vitória vai além do escritório. Ela é um marco para toda a comunidade da harmonização,
+              que, nas palavras dela, “vive sob a ameaça de pacientes levianos que ameaçam de difamação por meio de
+              uma imprensa que privilegia a geração de dano e a destruição de nomes à verdade e à resolução de
+              problemas”.</p>
+
+            <a href="imagens/infografico-caso-russomanno.webp" target="_blank" rel="noopener" title="Abrir o infográfico em tamanho maior">
             <figure class="photo card" style="--ar: 16 / 9">
-              <img src="imagens/caixa-volta-a-respirar.webp" alt="Brunna Letícia, advogada da Juk" onerror="this.style.display='none'">
-              <figcaption>Brunna Letícia, advogada da Juk.</figcaption>
+              <img src="imagens/infografico-caso-russomanno.webp" alt="Linha do tempo do caso: de maio de 2024, quando a Patrulha entra na clínica, à vitória completa no TJSP em 6 de novembro de 2026" onerror="this.parentNode.style.display='none'">
+              <figcaption>Linha do tempo do caso. Clique para ampliar.</figcaption>
             </figure>
-
-            <p>No fim do ano passado, um dos clientes mais importantes da Juk vivia um momento de preocupação.
-              Depois de alguns anos de operação, a inadimplência pesava no caixa e o cenário pedia atenção. Ele
-              decidiu abrir os números com o escritório, e foi a partir dessa conversa que o Núcleo ATP estruturou
-              um plano de ação junto com a equipe.</p>
-
-            <p>A advogada Brunna Letícia conta que o primeiro passo foi olhar para a origem do problema. Os
-              contratos foram revistos e passaram a prever cobrança por módulo, conforme a previsão legal. A multa
-              foi ajustada aos parâmetros que o Judiciário costuma acolher, o que trouxe mais segurança na hora de
-              cobrar.</p>
-
-            <p>Com a base contratual reorganizada, vieram as ações práticas: um mutirão de cobrança, o
-              acompanhamento semanal dos devedores e a condução dos processos, que resultaram em sentenças
-              procedentes e bloqueio de contas. A partir daí, os próprios devedores passaram a procurar o cliente
-              para fechar acordo.</p>
-
-            <p>Na reunião mensal de outubro, veio o retorno. O cliente fez questão de contar que o caixa começou a
-              mudar, com entradas significativas frente às inadimplências. As brechas que alimentavam o problema
-              foram fechadas, e o resultado aparece onde ele mais sente: no dia a dia financeiro da empresa.</p>
-
-            <div class="callout">
-              <h4>Fica o agradecimento</h4>
-              <p>Obrigada, Brunna, por trazer essa história para o Zine. Ela mostra, na prática, o que significa
-                lutar pelos negócios mais valiosos e respeitados da harmonização.</p>
-            </div>
-
-            <div class="share-fim">
-              <span>Compartilhar</span>
-              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-caixa-volta-a-respirar.html" data-titulo="Quando o caixa volta a respirar graças à Juk" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
-            </div>
-          </article>
-
-          <article class="artigo">
-            <h3 class="titulo">Contrato bem-feito, denúncia arquivada</h3>
-
-            <figure class="photo card" style="--ar: 3213 / 2304">
-              <img src="imagens/denuncia-arquivada.webp" alt="Escultura de rosto pedindo silêncio diante da janela do escritório, com a cidade ao fundo" onerror="this.style.display='none'">
-              <figcaption>Uma cláusula escrita desde o início falou mais alto no CRO.</figcaption>
-            </figure>
-
-            <p>Em outubro, uma das vitórias que fizeram o time vibrar veio do Conselho Regional de Odontologia. A
-              comissão de ética acolheu integralmente a defesa conduzida pelo time do Núcleo Home e opinou pelo
-              arquivamento de uma denúncia contra uma clínica cliente da Juk.</p>
-
-            <p>A paciente tinha feito a consulta inicial com uma profissional e, no dia do procedimento, foi
-              atendida por outra. Sentiu-se lesada e levou o caso ao CRO, que poderia ter aberto processo contra a
-              profissional da consulta.</p>
-
-            <p>O que decidiu o caso foi um detalhe que estava no contrato desde o início. Uma cláusula informava
-              que a clínica é multidisciplinar e que o procedimento poderia ser feito por mais de um profissional.
-              O Conselho também levou em conta que a paciente aceitou o atendimento com outra pessoa e ficou
-              satisfeita com o resultado.</p>
-
-            <p>O cliente comemorou nas redes e fez questão de agradecer ao time da Juk, especialmente à head do
-              time, nossa diva Joanna Holthausen.</p>
+            </a>
 
             <div class="callout">
               <h4>Fica o reconhecimento</h4>
-              <p>É o tipo de vitória que começa muito antes da defesa, com um documento escrito para proteger o
-                negócio quando ele mais precisa. Parabéns, time!</p>
+              <p>À Ana, que não aceitou a primeira derrota e, com estratégia e coragem, mostrou que a reputação de
+                quem trabalha sério também merece proteção. É assim que a gente luta pelos negócios mais valiosos e
+                respeitados da harmonização. Parabéns, doutora!</p>
             </div>
 
             <div class="share-fim">
               <span>Compartilhar</span>
-              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-denuncia-arquivada.html" data-titulo="Contrato bem-feito, denúncia arquivada" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
-            </div>
-          </article>
-
-          <article class="artigo">
-            <h3 class="titulo">Outubro Rosa leva conversa sobre prevenção para dentro da Juk</h3>
-
-            <figure class="photo card" style="--ar: 16 / 9">
-              <img src="imagens/outubro-rosa.webp" alt="Palestra de Outubro Rosa na Juk Cattani" onerror="this.style.display='none'">
-              <figcaption>Palestra “A prevenção é o treino para a Vida”, com voluntárias da Rede Feminina de Combate ao Câncer de Balneário Camboriú.</figcaption>
-            </figure>
-
-            <p>Em 13 de outubro, a Juk recebeu a palestra “A prevenção é o treino para a Vida”, sobre câncer de
-              mama e do colo do útero. Conduzida por Juliane e Jane, voluntárias da Rede Feminina de Combate ao
-              Câncer de Balneário Camboriú, a conversa reuniu cerca de 40 colaboradores, no auditório do 22º andar
-              e remotamente.</p>
-
-            <p>As palestrantes abordaram a importância do diagnóstico precoce, do autoconhecimento das mamas e da
-              atenção a sinais como nódulos, alterações na pele, secreção e mudanças no formato.</p>
-
-            <p>Também reforçaram os exames de rotina, como a mamografia conforme orientação médica, e hábitos de
-              prevenção: alimentação equilibrada, atividade física e redução do consumo de álcool e cigarro. Ao
-              final, apresentaram os serviços gratuitos da Rede Feminina à comunidade.</p>
-
-            <p>Organizada por Bruna Thamires, coordenadora Administrativa, Financeira e de Gestão de Pessoas, a
-              ação foi bem avaliada pelos participantes, que destacaram o acolhimento das palestrantes e pediram
-              mais encontros.</p>
-
-            <div class="pull">
-              <p>“Se uma única pessoa saiu dali decidida a marcar seus exames, a ação já valeu a pena.”</p>
-              <span>Bruna Thamires · Coordenação Administrativa, Financeira e de Gestão de Pessoas</span>
-            </div>
-
-            <p>A proposta é dar mais espaço à conscientização no calendário de bem-estar da Juk. O Novembro Azul,
-              voltado à saúde do homem, já está nos planos, e as sugestões recebidas no formulário de avaliação
-              ajudarão a definir os temas do próximo ano.</p>
-
-            <div class="share-fim">
-              <span>Compartilhar</span>
-              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-outubro-rosa.html" data-titulo="Outubro Rosa leva conversa sobre prevenção para dentro da Juk" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-ana-record-russomanno.html" data-titulo="Juk Cattani vence Record e Russomanno no TJSP e garante a retirada de reportagem do ar" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
             </div>
           </article>
         </div>
 
         <aside>
           <div class="block">
-            <h5>O plano que fez o caixa respirar</h5>
+            <h5>O caso em etapas</h5>
             <ul class="lista">
-              <li>Contratos revistos, com <b>cobrança por módulo</b></li>
-              <li>Multa ajustada aos parâmetros do Judiciário</li>
-              <li><b>Mutirão de cobrança</b> e acompanhamento semanal</li>
-              <li>Sentenças procedentes e bloqueio de contas</li>
+              <li>Paciente aciona a <b>Patrulha do Consumidor</b></li>
+              <li>Equipe grava por <b>cerca de 40 minutos</b> na clínica, mesmo com a recusa da profissional</li>
+              <li><b>1º grau:</b> prevalece a liberdade de imprensa</li>
+              <li><b>2º grau:</b> Record e Russomanno condenados, e reportagem retirada do ar</li>
+              <li>Ação da paciente contra a profissional: <b>perdeu nas duas instâncias</b></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="editoria" id="prova-de-bastidor">
+      <div class="editoria-head">
+        <h2>Prova de Bastidor</h2>
+        <p>Conquista de bastidor, com prova e técnica.</p>
+      </div>
+
+      <div class="conteudo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">Sucesso do Cliente: Relacionamento cria fluxo para acompanhar o primeiro ano do assessorado</h3>
+
+            <p class="linha-fina">Iniciativa aproxima a Juk de quem acabou de chegar, antes que surja qualquer
+              reclamação.</p>
+
+            <figure class="photo card" style="--ar: 4 / 3">
+              <img src="imagens/sucesso-do-cliente.webp" alt="Reunião do Relacionamento" onerror="this.parentNode.style.display='none'">
+            </figure>
+
+            <p>Quem fecha uma assessoria com a Juk sempre chega cheio de expectativa. Às vezes com uma demanda
+              urgente, às vezes só com a vontade de finalmente ter alguém cuidando da parte jurídica da clínica. E é
+              justamente nos primeiros meses que essa relação se define: é ali que o cliente aprende a usar a
+              assessoria, entende os prazos e decide, mesmo sem perceber, se fez a escolha certa.</p>
+
+            <p>Foi olhando para esse momento que o Relacionamento criou o projeto de Sucesso do Cliente, aprovado
+              pelo diretor de operações, Eduardo Matzenbacher, em 18 de novembro. O trabalho foi desenvolvido por
+              Tatiana Cotrim, head da área, e pela analista Tammy Silva dos Santos.</p>
+
+            <p>A ideia nasceu do mapa da jornada do cliente, publicado na edição passada. Cruzando o mapa com as
+              pesquisas de satisfação e os feedbacks, o time chegou a uma conclusão: a Juk já sabe ouvir o cliente.
+              O que faltava era se aproximar de quem acabou de chegar, antes que ele precisasse reclamar.</p>
+
+            <figure class="photo card" style="--ar: 5712 / 3336">
+              <img src="imagens/sucesso-do-cliente-reuniao.webp" alt="Reunião do Relacionamento" onerror="this.parentNode.style.display='none'">
+            </figure>
+
+            <h4>O que acontece no primeiro ano de acompanhamento</h4>
+
+            <p>A partir de agora, o primeiro ano do assessorado ganha marcos definidos. Logo no dia seguinte ao
+              fechamento, o cliente recebe as boas-vindas com uma pergunta simples e poderosa: daqui a um ano, o
+              que precisa ter acontecido para a assessoria ter valido a pena?</p>
+
+            <p>A resposta vira o fio condutor do ano. No 30º dia, o Relacionamento confere se ele já sabe acionar a
+              Juk. Aos 90 dias, observa se ele se afastou. E no nono mês, prepara um balanço de tudo o que o
+              cliente viveu com o escritório, que a Stephanie Molina leva para a conversa de renovação. A regra que
+              guia o fluxo é clara: nenhum cliente novo passa 60 dias sem ouvir da Juk por iniciativa da Juk.</p>
+
+            <p>Cada cliente também passa a ter um sinal de saúde, em verde, amarelo ou vermelho, que ajuda o time a
+              perceber quando algo não vai bem a tempo de agir.</p>
+
+            <div class="pull">
+              <p>“O objetivo final é tornar todo risco visível por cliente nos primeiros 90 dias.”</p>
+              <span>Tatiana Cotrim · Head de Relacionamento</span>
+            </div>
+
+            <p>Para Tatiana, tudo começa por fazer o cliente usar a assessoria desde cedo, com a expectativa certa
+              de prazo e escopo, e registrar logo no início o que ele espera do ano. Assim, os ajustes acontecem no
+              caminho, e não só quando o contrato está perto do fim.</p>
+
+            <h4>Fique de olho</h4>
+
+            <p>O fluxo está em piloto com alguns clientes que chegaram nos últimos meses e passa a valer em janeiro
+              de 2027 para novos assessorados e renovações. No final de novembro, Relacionamento, Controladoria e
+              Assessoria Ativa se reúnem para fechar os detalhes, e o Comercial entra na etapa de renovação.</p>
+
+            <p>Afinal, cuidar bem de quem acabou de chegar também é uma forma de lutar pelos negócios mais valiosos
+              e respeitados da harmonização.</p>
+
+            <p class="credito">Fotos: Vanessa Bonmann</p>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-sucesso-do-cliente.html" data-titulo="Sucesso do Cliente: Relacionamento cria fluxo para acompanhar o primeiro ano do assessorado" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+
+          <article class="artigo">
+            <h3 class="titulo">Juk After inova e testa novo modelo de plantão a partir de dezembro</h3>
+
+            <p class="linha-fina">Depois de dois meses com plantões diários, o atendimento comercial fora do
+              expediente experimenta um modelo focado nos fins de semana.</p>
+
+            <p>Quem chama a Juk pelo WhatsApp à noite ou no fim de semana, para conhecer os serviços do escritório,
+              já não precisa esperar o próximo expediente. Desde sua criação, o Juk After garante que esses
+              contatos sejam atendidos na hora, e o projeto segue em fase de teste, experimentando formatos para
+              chegar ao modelo ideal.</p>
+
+            <p>Em outubro e novembro, os plantões aconteceram todos os dias do mês. Em dezembro, o formato muda: o
+              atendimento vai acontecer somente aos sábados e domingos. A ideia é comparar os resultados, avaliar o
+              impacto na rotina dos colaboradores e na operação e, a partir disso, definir o formato mais adequado
+              para a Juk.</p>
+
+            <p>Os primeiros resultados já mostraram o potencial do projeto. Como contamos na
+              <a href="edicoes/02/noticia-juk-after.html">edição passada</a>, em pouco mais de um mês de teste, o
+              Juk After gerou a venda de duas assessorias e de um pacote de documentos, em conversas que começaram
+              fora do expediente.</p>
+
+            <div class="pull">
+              <p>“Testar caminhos diferentes faz parte de qualquer projeto que nasce para dar certo.”</p>
+              <span>Bruna Thamires · Coordenadora Administrativa, Financeira e de Gestão de Pessoas</span>
+            </div>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-juk-after-fins-de-semana.html" data-titulo="Juk After inova e testa novo modelo de plantão a partir de dezembro" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="block">
+            <h5>O primeiro ano do assessorado</h5>
+            <ul class="lista">
+              <li><b>Dia seguinte:</b> boas-vindas e a pergunta do ano</li>
+              <li><b>30º dia:</b> ele já sabe acionar a Juk?</li>
+              <li><b>90 dias:</b> ele se afastou?</li>
+              <li><b>9º mês:</b> balanço para a conversa de renovação</li>
+              <li>Nenhum cliente novo passa <b>60 dias</b> sem ouvir da Juk</li>
             </ul>
           </div>
           <div class="block">
-            <h5>Outubro Rosa: sinais de atenção</h5>
+            <h5>Juk After: o novo formato</h5>
             <ul class="lista">
-              <li>Nódulos</li>
-              <li>Alterações na pele</li>
-              <li>Secreção</li>
-              <li>Mudanças no formato</li>
+              <li><b>Outubro e novembro:</b> plantão todos os dias</li>
+              <li><b>Dezembro:</b> somente sábados e domingos</li>
             </ul>
           </div>
         </aside>
@@ -1308,53 +1122,202 @@
       <div class="conteudo">
         <div>
           <article class="artigo">
-            <h3 class="titulo">Mapa da jornada do cliente orienta melhorias na Assessoria Ativa</h3>
+            <h3 class="titulo">Juk Cattani investe em lideranças e começa 2027 com programa de formação</h3>
 
-<p>O Relacionamento mapeou a experiência dos clientes da Assessoria Ativa, do primeiro contato nas
-              redes sociais à renovação ou saída. São 50 pontos de contato em seis áreas: 37 visíveis ao
-              assessorado e 13 nos bastidores. O documento identifica responsáveis, canais, prazos e dificuldades,
-              com atenção às passagens entre equipes, quando informações sobre o cliente podem se perder.</p>
+            <p class="linha-fina">Seis encontros presenciais, entre janeiro e março, vão preparar os líderes do
+              escritório com foco em pessoas, resultados e cultura.</p>
 
-            <p>Liderado por Tatiana Cotrim, o trabalho contou com Janaína Amorim, da Controladoria, na extração de
-              dados do EasyJur e reunião dos POPs, e teve acompanhamento de Eduardo Matzenbacher, diretor de
-              Operações, e Gabriel Bellini, coordenador de Relações com o Mercado.</p>
+            <p>Todo time que cresce chega a um ponto em que a forma de liderar precisa crescer junto. Foi pensando
+              nisso que a Juk Cattani estruturou o Programa de Desenvolvimento de Lideranças, que começa a ser
+              alinhado em dezembro e reunirá todos os líderes do escritório.</p>
 
-            <p>Apresentado em outubro, o mapa apontou <b>21 oportunidades de melhoria. Nove viraram metas para o
-              último trimestre do ano, e quatro já foram concluídas:</b></p>
+            <p>A iniciativa é uma das metas da Administração para preparar os líderes com visão de longo prazo.
+              Serão seis encontros presenciais, a cada quinze dias, com cerca de quatro horas de duração, entre
+              janeiro e março. O trabalho vai focar nas competências comportamentais da liderança, no comportamento
+              orientado a resultados e em dar ainda mais consistência à cultura da Juk no dia a dia das
+              equipes.</p>
 
-            <div class="callout">
-              <h4>Já concluídas</h4>
-              <ul>
-                <li><b>Saída organizada:</b> procedimento definido, com prazo total e passo a passo para o
-                  cliente.</li>
-                <li><b>Relatório ativo:</b> cobertura medida, alcançando quase todos os assessorados com processo
-                  judicial a cada dois meses.</li>
-                <li><b>Renovação com mais contexto:</b> Stephanie Molina, de Relações com o Mercado, passou a
-                  receber pesquisas de satisfação e atualizações dos clientes ao longo do ano.</li>
-                <li><b>Atenção ao baixo uso:</b> identificação dos assessorados que pouco utilizam a assessoria,
-                  perfil com maior risco de não renovar, para acompanhamento próximo.</li>
-              </ul>
+            <p>Antes dos encontros com os líderes, o programa começa pela diretoria: em dezembro, o fundador,
+              Guilherme Cattani, e o diretor de operações, Eduardo Matzenbacher, fazem o alinhamento inicial com a
+              consultoria.</p>
+
+            <h4>Quem conduz</h4>
+
+            <p>Os encontros serão conduzidos por Camila Schroeder e Marina Dias, da consultoria LCM. Camila é
+              sócia-diretora da LCM e especialista em governança, gestão de riscos e estratégia, com mais de nove
+              anos de experiência. Marina tem dez anos de experiência em gestão de pessoas e desenvolvimento
+              organizacional, com foco em estruturas de remuneração estratégica.</p>
+
+            <div class="pull">
+              <p>“Quando a liderança evolui, toda a empresa evolui junto.”</p>
+              <span>Bruna Thamires · Coordenadora Administrativa, Financeira e de Gestão de Pessoas</span>
             </div>
 
-            <p>Até o fim do ano, o time prepara os POPs do Raio-X Trabalhista, do Pack LGPD e do Relatório Ativo
-              dos Assessorados, para registrar as etapas dessas entregas e criar indicadores de controle.</p>
+            <p>Para Bruna Thamires, investir nos líderes agora é uma escolha estratégica. “Os líderes são a ponte
+              entre a direção da Juk e o dia a dia das equipes, e é por meio deles que a nossa cultura ganha vida”,
+              declara.</p>
+
+            <p>Segundo ela, num momento de crescimento e de mudanças rápidas, a Juk precisa de líderes preparados
+              para tomar boas decisões, desenvolver pessoas e manter o time engajado e confiante. “Desenvolver quem
+              lidera é, na prática, cuidar do futuro da Juk e de cada pessoa que faz parte dela.”</p>
+
+            <h4>Estamos de olho</h4>
+
+            <p>O primeiro encontro com os líderes acontece em janeiro. Ao longo do programa, o Zine irá acompanhar o
+              que muda na rotina das equipes.</p>
 
             <div class="share-fim">
               <span>Compartilhar</span>
-              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-mapa-da-jornada.html" data-titulo="Mapa da jornada do cliente orienta melhorias na Assessoria Ativa" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-programa-de-liderancas.html" data-titulo="Juk Cattani investe em lideranças e começa 2027 com programa de formação" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
             </div>
           </article>
         </div>
 
         <aside>
           <div class="block">
-            <h5>O mapa em números</h5>
+            <h5>O programa em números</h5>
             <div class="stats">
-              <div class="stat"><b>50</b><span>pontos de contato em seis áreas</span></div>
-              <div class="stat"><b>37</b><span>visíveis ao assessorado, e 13 nos bastidores</span></div>
-              <div class="stat"><b>21</b><span>oportunidades de melhoria</span></div>
-              <div class="stat"><b>9 → 4</b><span>viraram metas do trimestre, e quatro já foram concluídas</span></div>
+              <div class="stat"><b>6</b><span>encontros presenciais</span></div>
+              <div class="stat"><b>15</b><span>dias entre um encontro e outro</span></div>
+              <div class="stat"><b>~4h</b><span>de duração cada</span></div>
+              <div class="stat"><b>jan–mar</b><span>de 2027</span></div>
             </div>
+          </div>
+          <div class="block">
+            <h5>Quem conduz</h5>
+            <ul class="lista">
+              <li><b>Camila Schroeder</b> — sócia-diretora da LCM</li>
+              <li><b>Marina Dias</b> — consultora da LCM</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="editoria" id="collab">
+      <div class="editoria-head">
+        <h2>Collab do Mês</h2>
+        <p>Quando áreas diferentes se juntam para construir algo novo.</p>
+      </div>
+
+      <div class="conteudo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">Recesso com tranquilidade: Juk Cattani mantém plantão para as urgências dos clientes</h3>
+
+            <p class="linha-fina">Entre 21 de dezembro e 3 de janeiro, boa parte do time entra em recesso, e a Juk
+              garante atendimento ao que não pode esperar.</p>
+
+            <p>Depois de um ano de muita luta, chegam os merecidos dias de glória dos nossos Jukers. A partir de 21
+              de dezembro, a maior parte do time entra em recesso, com retorno às atividades em 4 de janeiro de
+              2027.</p>
+
+            <p>Mas urgências não tiram férias. Por isso, durante o recesso, a Juk mantém um plantão dedicado ao
+              atendimento dos assessorados, para que nenhum cliente fique sem apoio num momento em que
+              precisa.</p>
+
+            <h4>Como vai funcionar</h4>
+
+            <p>O plantão acontece em seis dias: 21, 22 e 23 de dezembro, na primeira semana, e 28, 29 e 30 de
+              dezembro, na segunda. Nos dias 24 e 31 não haverá atendimento.</p>
+
+            <h4>Fique de olho</h4>
+
+            <p>Quem estiver de plantão receberá as orientações diretamente da coordenação. Para os demais, a Juk
+              deseja um ótimo descanso: é hora de recarregar as energias e voltar com tudo em 2027.</p>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-recesso-plantao.html" data-titulo="Recesso com tranquilidade: Juk Cattani mantém plantão para as urgências dos clientes" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="block">
+            <h5>Plantão do recesso</h5>
+            <ul class="lista">
+              <li><b>21, 22 e 23</b> de dezembro</li>
+              <li><b>28, 29 e 30</b> de dezembro</li>
+              <li>Sem atendimento em <b>24 e 31</b></li>
+              <li>Retorno de todo o time em <b>4 de janeiro</b></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="editoria" id="voz-do-time">
+      <div class="editoria-head">
+        <h2>Voz do Time</h2>
+        <p>Gente da Juk falando com a Juk.</p>
+      </div>
+
+      <div class="conteudo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">Boas-vindas a quem chegou em novembro</h3>
+
+            <p class="linha-fina">Quatro novos colaboradores reforçam o Núcleo Trabalhista, a Controladoria e o
+              RH.</p>
+
+            <p>Novembro trouxe gente nova para a Juk. Quatro colaboradores chegaram ao escritório neste mês, no
+              Trabalhista, na Controladoria e no RH, e já começam a deixar sua marca no time. Conheça um pouco de
+              cada um:</p>
+
+            <div class="aniversariantes">
+              <div class="pessoa">
+                <div class="top">
+                  <span class="av">EM<img src="imagens/pessoas/esdras-morais.webp" alt="" onerror="this.style.display='none'"></span>
+                  <div><b>Esdras Pereira de Morais</b><span class="data">Advogado Trabalhista · desde 12/11</span></div>
+                </div>
+                <p>Acolhido e incluído pela equipe desde o primeiro dia, Esdras tem aprendido algo novo a cada expediente. Quando o assunto é lazer, é presença garantida em eventos e festivais de música eletrônica.</p>
+                <p class="fala">“A cada dia, tenho aprendido algo novo e tenho certeza de que essa evolução continuará ao longo dessa jornada.”</p>
+              </div>
+              <div class="pessoa">
+                <div class="top">
+                  <span class="av">SS<img src="imagens/pessoas/simone-stefanello.webp" alt="" onerror="this.style.display='none'"></span>
+                  <div><b>Simone Stefanello</b><span class="data">Analista de DP e RH · desde 16/11</span></div>
+                </div>
+                <p>Simone já chegou com a expectativa lá em cima, e o acolhimento dos primeiros dias foi ainda melhor do que ela imaginava. Nas horas livres, adora andar de bike, cuidar dos pets e mudar os móveis de lugar: tem um lado inquieto que gosta de ver as coisas se transformando e de deixar os ambientes com a cara dela.</p>
+                <p class="fala">“Confesso que, mesmo chegando com muita expectativa, não imaginava que me sentiria tão acolhida logo nos primeiros dias.”</p>
+              </div>
+              <div class="pessoa">
+                <div class="top">
+                  <span class="av">JM<img src="imagens/pessoas/juliana-meireles.webp" alt="" onerror="this.style.display='none'"></span>
+                  <div><b>Juliana Schiavon Meireles</b><span class="data">Assistente de Controladoria · desde 23/11</span></div>
+                </div>
+                <p>Com a recepção da Jana e da Any, Juliana já se sente em casa, e ainda tem a companhia da Karol, que entrou no mesmo dia. Longe da mesa de trabalho, é viciada em padel e divide o coração com a Pandora, sua pug e xodó.</p>
+                <p class="fala">“Também fiquei feliz de ter entrado junto com a Karol: como somos novas na empresa, está sendo bem legal dividir com ela esse começo aqui.”</p>
+              </div>
+              <div class="pessoa">
+                <div class="top">
+                  <span class="av">KF<img src="imagens/pessoas/karolayne-fuster.webp" alt="" onerror="this.style.display='none'"></span>
+                  <div><b>Karolayne Rodrigues Fuster</b><span class="data">Assistente Jurídica de Controladoria Pleno · desde 23/11</span></div>
+                </div>
+                <p>Em dias de muito aprendizado, Karolayne fica cada vez mais encantada com a cultura da Juk. No tempo livre, pratica yoga, adora trilhas e agora está se aventurando em um novo esporte: a meta é aprender a surfar.</p>
+                <p class="fala">“Quanto mais conheço a Juk, mais impressionada fico com a cultura da empresa e com o time.”</p>
+              </div>
+            </div>
+
+            <p>Sejam muito bem-vindos! Que essa jornada seja cheia de aprendizado, conquistas e boas histórias para
+              contar aqui na Juk e no Zine.</p>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-boas-vindas-novembro.html" data-titulo="Boas-vindas a quem chegou em novembro" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <aside>
+          <div class="block">
+            <h5>Também em Voz do Time</h5>
+            <a class="link-box" href="materia.html">
+              <b>HOFTV e a decisão de ter mídia própria</b>
+              <span>Por Eduardo Matzenbacher, Diretor de Operações</span><br>
+              <em>Ler artigo</em>
+            </a>
           </div>
         </aside>
       </div>
@@ -1366,152 +1329,219 @@
         <p>Quem os clientes fizeram questão de lembrar pelo nome.</p>
       </div>
 
-      <div class="conteudo">
+      <div class="conteudo solo">
         <div>
           <article class="artigo">
-            <h3 class="titulo">Elogios de outubro</h3>
+            <h3 class="titulo">Elogios de novembro</h3>
 
             <figure class="photo card" style="--ar: 2000 / 1414">
-              <img src="imagens/ranking-elogios-outubro.webp" alt="Ranking individual de menções de outubro" onerror="this.style.display='none'">
-              <figcaption>Pódio e ranking individual de menções em outubro.</figcaption>
+              <img src="imagens/ranking-elogios-novembro.webp" alt="Ranking individual de menções de novembro" onerror="this.parentNode.style.display='none'">
+              <figcaption>Pódio e ranking individual de menções em novembro.</figcaption>
             </figure>
 
-            <p>Em outubro, os clientes registraram 57 elogios ao nosso time. Foram 47 com nome e sobrenome e mais
-              10 para a Equipe Juk como um todo.</p>
-
-            <p>No pódio, a advogada Gabriela Saling lidera com 10 menções, seguida pela Joanna Holthausen, com 8, e
-              pela Rafaela Martins, com 6. Mas o gráfico mostra mais do que o pódio: são 16 pessoas lembradas pelo
-              nome, em áreas diferentes do escritório. Cada menção é um cliente que parou para dizer que fez
-              diferença.</p>
-
             <div class="callout">
-              <h4>O pódio de outubro</h4>
+              <h4>O pódio de novembro</h4>
               <ul>
-                <li><b>1º · Gabriela Saling</b> — 10 menções</li>
-                <li><b>2º · Joanna Holthausen</b> — 8 menções</li>
-                <li><b>3º · Rafaela Martins</b> — 6 menções</li>
+                <li><b>1º · Joanna</b> — 8 menções</li>
+                <li><b>2º · Gabriela Saling</b> — 7 menções</li>
+                <li><b>3º · Rafa</b> — 6 menções</li>
               </ul>
+              <p style="margin-top:10px">E mais 4 elogios direcionados à Equipe Juk como um todo.</p>
             </div>
-
-            <p>Parabéns a todos. É no dia a dia de cada um que a gente luta pelos negócios mais valiosos e
-              respeitados da harmonização.</p>
 
             <div class="share-fim">
               <span>Compartilhar</span>
-              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-elogios-de-outubro.html" data-titulo="Elogios de outubro" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-elogios-de-novembro.html" data-titulo="Elogios de novembro" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="editoria" id="confra">
+      <div class="editoria-head">
+        <h2>Confra Juk 2026</h2>
+        <p>Galeria de fotos da confraternização.</p>
+      </div>
+
+      <div class="conteudo solo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">Confra Juk Cattani 2026: celebração e homenagens</h3>
+
+            <figure class="photo card" style="--ar: 5088 / 3532">
+              <img src="imagens/confra-01.webp" alt="Foto do grupo na Confra Juk 2026" onerror="this.parentNode.style.display='none'">
+              <figcaption>Confra Juk 2026.</figcaption>
+            </figure>
+
+            <p>Depois de um ano de muito trabalho, chegou a hora de brindar. A Confra Juk aconteceu no dia 28 de
+              novembro e reuniu os colaboradores num dia de celebração, com entrega de presentes de fim de ano,
+              drinks, delícias e uma roda de pagode que animou a festa até o fim.</p>
+
+            <p>Tivemos também um discurso de agradecimento do Guilherme, lembrando as conquistas do ano e o papel
+              de cada um em lutar pelos negócios mais valiosos e respeitados da harmonização.</p>
+
+            <p>Mas um dos momentos mais emocionantes foi a entrega de troféus para quem completou anos de casa. Os
+              homenageados foram:</p>
+
+            <div class="callout">
+              <h4>5 anos</h4>
+              <ul>
+                <li><b>Lucas Concolatto</b></li>
+              </ul>
+              <h4 style="margin-top:14px">3 anos</h4>
+              <ul>
+                <li><b>Joanna Holthausen</b></li>
+                <li><b>Rafaela Martins</b></li>
+                <li><b>Leandro de Freitas</b></li>
+                <li><b>Leandra Rodrigues</b></li>
+                <li><b>Eduardo Matzenbacher</b></li>
+              </ul>
+            </div>
+
+            <p>Fica o reconhecimento a quem segue junto, ano após ano, fazendo a Juk ser única. Que venha 2027!</p>
+
+            <div class="galeria">
+              <a href="imagens/confra-02.webp" target="_blank" rel="noopener"><img src="imagens/confra-02.webp" alt="Foto da Confra Juk 2026" loading="lazy"></a>
+              <a href="imagens/confra-03.webp" target="_blank" rel="noopener"><img src="imagens/confra-03.webp" alt="Foto da Confra Juk 2026" loading="lazy"></a>
+              <a href="imagens/confra-04.webp" target="_blank" rel="noopener"><img src="imagens/confra-04.webp" alt="Foto da Confra Juk 2026" loading="lazy"></a>
+              <a href="imagens/confra-05.webp" target="_blank" rel="noopener"><img src="imagens/confra-05.webp" alt="Foto da Confra Juk 2026" loading="lazy"></a>
+              <a href="imagens/confra-06.webp" target="_blank" rel="noopener"><img src="imagens/confra-06.webp" alt="Foto da Confra Juk 2026" loading="lazy"></a>
+              <a href="imagens/confra-07.webp" target="_blank" rel="noopener"><img src="imagens/confra-07.webp" alt="Foto da Confra Juk 2026" loading="lazy"></a>
+              <a href="imagens/confra-08.webp" target="_blank" rel="noopener"><img src="imagens/confra-08.webp" alt="Foto da Confra Juk 2026" loading="lazy"></a>
+              <a href="imagens/confra-09.webp" target="_blank" rel="noopener"><img src="imagens/confra-09.webp" alt="Foto da Confra Juk 2026" loading="lazy"></a>
+            </div>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-confra-2026.html" data-titulo="Confra Juk Cattani 2026: celebração e homenagens" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="editoria" id="cattaverso">
+      <div class="editoria-head">
+        <h2>Cattaverso</h2>
+        <p>Notícias do ecossistema Cattani.</p>
+      </div>
+
+      <div class="conteudo">
+        <div>
+          <article class="artigo">
+            <h3 class="titulo">1 ano de João no time</h3>
+
+            <figure class="photo card" style="--ar: 1 / 1; max-width: 420px">
+              <img src="imagens/joao-junior.webp" alt="João Junior, do time Lolly" onerror="this.parentNode.style.display='none'">
+              <figcaption>João Junior, do time Lolly.</figcaption>
+            </figure>
+
+            <p>Fica aqui o nosso registro pelo primeiro ano do João Junior, que completou 1 ano de casa em 10 de
+              novembro. Ele faz parte do time Lolly, a house agency que faz o marketing do nosso ecossistema rodar.
+              João chegou sem experiência na área e, de lá para cá, mostrou muita dedicação e vontade de evoluir:
+              mudou de cargo, concluiu vários cursos e hoje ajuda a treinar quem está chegando ao time. Isso sem
+              falar que é o nosso agitador oficial e expert em drinks.</p>
+
+            <div class="pull">
+              <p>“A gente apostou muito no potencial dele. Ele está sendo uma pessoa muito importante no nosso time, e esse 1 ano que ele completou aqui é muito especial para nós do time de marketing.”</p>
+              <span>Gaby Hakuna · Head da Lolly</span>
+            </div>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-joao-1-ano.html" data-titulo="1 ano de João no time" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+
+          <article class="artigo">
+            <h3 class="titulo">Resguardia Experience: uma manhã para desacelerar</h3>
+
+            <figure class="photo card" style="--ar: 16 / 9">
+              <img src="imagens/resguardia-1.webp" alt="Aula de yoga ao ar livre com vista para o mar, na Resguardia Experience" onerror="this.parentNode.style.display='none'">
+              <figcaption>Resguardia Experience na Praia Brava, em Itajaí.</figcaption>
+            </figure>
+
+            <p>Em novembro, a Resguardia, nosso braço de responsabilidade civil, reuniu profissionais na
+              harmonização para uma manhã de yoga na Praia Brava, em Itajaí. A Resguardia Experience nasceu para
+              ser um respiro na rotina de quem constrói o próprio consultório todos os dias, com aula ao ar livre e
+              vista para o mar.</p>
+
+            <p>Durante o encontro, a diretora operacional, Nathalie Dellayla, falou sobre a pressão por perfeição
+              que existe na estética, muitas vezes vinda das próprias profissionais.</p>
+
+            <div class="pull">
+              <p>“A Resguardia quis promover esse evento justamente pra gente desacelerar, pra gente pensar mais na gente, pra gente se cuidar, porque se a nossa mente e o nosso coração não estiverem blindados, nada disso funciona.”</p>
+              <span>Nathalie Dellayla · Diretora operacional da Resguardia</span>
+            </div>
+
+            <figure class="photo card" style="--ar: 603 / 1040; max-width: 320px; margin-left: auto; margin-right: auto">
+              <img src="imagens/resguardia-2.webp" alt="Resguardia Experience na Praia Brava" onerror="this.parentNode.style.display='none'">
+            </figure>
+
+            <p>E vem mais por aí: a segunda edição já está nos planos.</p>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-resguardia-experience.html" data-titulo="Resguardia Experience: uma manhã para desacelerar" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
+            </div>
+          </article>
+
+          <article class="artigo">
+            <h3 class="titulo">ADVM: Fim do Caos reúne cerca de 90 advogados em Alphaville</h3>
+
+            <div class="dupla">
+            <figure class="photo card" style="--ar: 3 / 2">
+              <img src="imagens/advm-fim-do-caos.webp" alt="Palestra no Fim do Caos, da Advocacia de Monopólio" onerror="this.parentNode.style.display='none'">
+            </figure>
+            <figure class="photo card" style="--ar: 3 / 2">
+              <img src="imagens/advm-guilherme.webp" alt="Foto em grupo no Fim do Caos" onerror="this.parentNode.style.display='none'">
+            </figure>
+            </div>
+
+            <p>Nos dias 6 e 7 de novembro, a Advocacia de Monopólio, braço do ecossistema Cattani que ensina
+              advogados a encontrarem seu território, realizou a segunda edição do Fim do Caos na Casa do
+              Storytelling, em Alphaville (SP). Foram dois dias de imersão de porta fechada, com cerca de 90
+              advogados de diferentes áreas.</p>
+
+            <p>Os diretores da ADVM e palestrantes convidados conduziram a programação, cada um falando da área que
+              opera no dia a dia: posicionamento, vendas, governança, eficiência e encantamento de cliente.</p>
+
+            <p>Um dos pontos altos foram os depoimentos dos primeiros mentorados. Eles contaram como a doutrina
+              mudou não só os resultados dos seus escritórios, mas também a forma como enxergam a própria
+              carreira.</p>
+
+            <div class="pull">
+              <p>“O mais marcante desses dois dias foi ouvir os depoimentos dos mentorados, retratando não só a mudança de resultado nos seus escritórios, mas a mudança de mentalidade, o fato de eles terem verdadeiramente se encontrado. Isso tem muito mais valor do que qualquer faturamento isolado. Me mostrou que a nossa tese do monopólio tem sentido, tem vida e se sustenta de pé.”</p>
+              <span>Guilherme Cattani · Sócio da Advocacia de Monopólio</span>
+            </div>
+
+            <p>Com duas edições realizadas em 2026, o evento se consolida como o lugar de quem quer construir uma
+              advocacia com direção.</p>
+
+            <div class="share-fim">
+              <span>Compartilhar</span>
+              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-advm-fim-do-caos.html" data-titulo="ADVM: Fim do Caos reúne cerca de 90 advogados em Alphaville" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
             </div>
           </article>
         </div>
 
         <aside>
           <div class="block">
-            <h5>Outubro em números</h5>
-            <div class="stats">
-              <div class="stat"><b>57</b><span>elogios registrados pelos clientes</span></div>
-              <div class="stat"><b>47</b><span>com nome e sobrenome</span></div>
-              <div class="stat"><b>10</b><span>para a Equipe Juk como um todo</span></div>
-              <div class="stat"><b>16</b><span>pessoas lembradas pelo nome</span></div>
-            </div>
+            <h5>Nesta editoria</h5>
+            <ul class="lista">
+              <li><b>Lolly</b> — 1 ano de João no time</li>
+              <li><b>Resguardia</b> — manhã de yoga na Praia Brava</li>
+              <li><b>ADVM</b> — Fim do Caos em Alphaville</li>
+            </ul>
           </div>
         </aside>
       </div>
     </section>
 
-    <section class="editoria" id="aniversariantes">
-      <div class="editoria-head">
-        <h2>Feliz aniversário pra quem faz a Juk ser a Juk</h2>
-        <p>Aniversariantes de outubro.</p>
-      </div>
-
-      <div class="conteudo solo">
-        <div>
-          <p class="intro-aniv">Outubro foi intenso por vários motivos, e um dos melhores foi ver tanta gente
-            querida completando mais um ano de vida com a gente. Os aniversariantes do mês são:</p>
-
-          <div class="aniversariantes">
-            <div class="pessoa">
-              <div class="top">
-                <span class="av">TM<img src="imagens/pessoas/thayse-mattei.webp" alt="" onerror="this.style.display='none'"></span>
-                <div><b>Thayse Varmeling Mattei</b><span class="data">02/10 · Home</span></div>
-              </div>
-              <p>Tem a leitura como refúgio e a academia como rotina, e leva essa mesma dedicação pra advocacia. Uma combinação rara de estudo, força e constância, dentro e fora do escritório.</p>
-            </div>
-            <div class="pessoa">
-              <div class="top">
-                <span class="av">TR<img src="imagens/pessoas/theivison-rocha.webp" alt="" onerror="this.style.display='none'"></span>
-                <div><b>Theivison Vieira Lopes Rocha</b><span class="data">08/10 · ATP</span></div>
-              </div>
-              <p>Faz parte do time do ATP, cuidando à distância da vigilância sanitária dos clientes lá de Maceió. Entre uma série na academia e um pagode pra relaxar, ainda sobra energia pra ajudar todo mundo que precisa. É aquele tipo de pessoa que nunca deixa ninguém na mão quando bate a dúvida.</p>
-            </div>
-            <div class="pessoa">
-              <div class="top">
-                <span class="av">EM<img src="imagens/pessoas/eduardo-matzenbacher.webp" alt="" onerror="this.style.display='none'"></span>
-                <div><b>Eduardo Matzenbacher</b><span class="data">21/10 · Diretoria</span></div>
-              </div>
-              <p>Nosso gestor de operações, que corre atrás de resultado com a mesma intensidade de quem sabe que Fórmula 1 se vence nos detalhes e não só na velocidade. É o cara que organiza os bastidores da Juk, e se dependermos dele, sempre cruzaremos a linha de chegada.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="editoria" id="voz-do-time">
-      <div class="editoria-head">
-        <h2>Voz do Time</h2>
-        <p>Carta da editora.</p>
-      </div>
-
-      <div class="conteudo solo">
-        <div>
-          <article class="artigo">
-            <h3 class="titulo">Esse espaço quer o seu nome</h3>
-
-            <p>Esse mês eu custei a começar a escrever o nosso jornal interno, e olha que essa é uma das partes do
-              trabalho de que eu mais gosto, mas me desanimou ver tão poucas pautas chegando de um time que eu sei
-              que tem tanto pra contar.</p>
-
-            <p>Eu tenho uma hipótese, e ela é também uma confissão, porque é assim que eu me sinto: a gente passa o
-              dia fazendo as coisas funcionarem, e quando chega a hora de compartilhar não vê necessidade, porque
-              na nossa cabeça, só fizemos o nosso trabalho.</p>
-
-            <p>É frustrante se dedicar a algo e sentir que passou batido. Só que o mais frustrante de tudo é
-              perceber que, às vezes, passa batido até por nós mesmos.</p>
-
-            <p>Foi pra dar espaço a essas histórias que o Zine nasceu. Pra contar da skill que salvou alguém do
-              time de um B.O.zão, do atendimento que virou elogio, da vitória que abriu caminho pra outras pessoas
-              vencerem também.</p>
-
-            <div class="pull">
-              <p>“Não espere alguém perceber, porque o mundo raramente funciona assim.”</p>
-            </div>
-
-            <p>Conte uma conquista sua, reconheça um colega, divida algo que aprendeu. A gente merece ter orgulho
-              do que faz e falar sobre isso sem sentir que está se exibindo. E contar a história de alguém do time
-              pode ser o primeiro passo pra gente reconhecer o próprio papel também.</p>
-
-            <p>Por isso, na próxima edição, manda a sua pauta. Conta do seu jeito por aqui:
-              <a href="https://jukcattani.com.br/pautas/" target="_blank" rel="noopener">jukcattani.com.br/pautas</a>.</p>
-
-            <p>O Zine é nosso. E a gente quer muito colocar cada vez mais nomes nessas páginas.</p>
-
-            <div class="assina-carta">
-              <p style="margin:0 0 6px">Com carinho,</p>
-              <b>Dani Sisnandes</b>
-              <small>Coordenadora de Comunicação e Marketing da Juk e editora do Zine Juk</small>
-            </div>
-
-            <div class="share-fim">
-              <span>Compartilhar</span>
-              <button class="share" type="button" data-url="https://jukcattani.com.br/zinejuk/noticia-esse-espaco-quer-o-seu-nome.html" data-titulo="Esse espaço quer o seu nome" title="Compartilhar esta matéria" aria-label="Compartilhar esta matéria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.4"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.6"/></svg></button>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="cta">
       <div>
-        <h5>Tem pauta para a Edição #03?</h5>
+        <h5>Tem pauta para a Edição #04?</h5>
         <p>Conta pra gente: uma conquista de bastidor, uma boa notícia do seu núcleo ou alguém que merece um
           "aí tu veio". Envie pela <a href="https://jukcattani.com.br/pautas/" target="_blank" rel="noopener">página de pautas</a>.</p>
       </div>
@@ -1519,7 +1549,7 @@
     </section>
 
     <footer>
-      <span>ZINE JUK · Edição #02 · Outubro de 2026</span>
+      <span>ZINE JUK · Edição #03 · Novembro de 2026</span>
       <span>Jornal interno da Juk Cattani</span>
     </footer>
 
