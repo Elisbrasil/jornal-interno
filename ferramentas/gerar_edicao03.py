@@ -739,7 +739,7 @@ M["resguardia"] = dict(
 
 M["advm"] = dict(
     arquivo="noticia-advm-fim-do-caos.html", editoria="cattaverso", og="advm-fim-do-caos.jpg",
-    titulo="ADVM: Fim do Caos reúne cerca de 90 advogados em Alphaville",
+    titulo="ADVM: Fim do Caos reúne cerca de 60 advogados em Alphaville",
     descricao="Nos dias 6 e 7 de novembro, a Advocacia de Monopólio realizou a segunda edição do Fim do Caos na Casa do Storytelling, em Alphaville (SP).",
     corpo=f"""            <div class="dupla">
 {foto("advm-fim-do-caos.webp", "Palestra no Fim do Caos, da Advocacia de Monopólio", "", ar="3 / 2")}
@@ -748,7 +748,7 @@ M["advm"] = dict(
 
             <p>Nos dias 6 e 7 de novembro, a Advocacia de Monopólio, braço do ecossistema Cattani que ensina
               advogados a encontrarem seu território, realizou a segunda edição do Fim do Caos na Casa do
-              Storytelling, em Alphaville (SP). Foram dois dias de imersão de porta fechada, com cerca de 90
+              Storytelling, em Alphaville (SP). Foram dois dias de imersão de porta fechada, com cerca de 60
               advogados de diferentes áreas.</p>
 
             <p>Os diretores da ADVM e palestrantes convidados conduziram a programação, cada um falando da área que
@@ -1273,7 +1273,7 @@ def pagina_capa():
              "com a saúde do homem."),
         nota("Voz do Time", "Boas-vindas a quem chegou em novembro", "noticia-boas-vindas-novembro.html",
              "Quatro novos colaboradores reforçam o Núcleo Trabalhista, a Controladoria e o RH."),
-        nota("Cattaverso", "ADVM: Fim do Caos reúne cerca de 90 advogados em Alphaville",
+        nota("Cattaverso", "ADVM: Fim do Caos reúne cerca de 60 advogados em Alphaville",
              "noticia-advm-fim-do-caos.html",
              "Dois dias de imersão de porta fechada, com depoimentos dos primeiros mentorados."),
         nota("Cattaverso", "Resguardia Experience: uma manhã para desacelerar", "noticia-resguardia-experience.html",
@@ -1403,7 +1403,7 @@ def pagina_capa():
           <div class="stats">
             <div class="stat"><b>4</b><span>novos colaboradores no time</span></div>
             <div class="stat"><b>6</b><span>Jukers homenageados por tempo de casa</span></div>
-            <div class="stat"><b>~90</b><span>advogados no Fim do Caos, da ADVM</span></div>
+            <div class="stat"><b>~60</b><span>advogados no Fim do Caos, da ADVM</span></div>
             <div class="stat"><b>19,5 mil</b><span>inscritos da HOFTV no YouTube</span></div>
           </div>
         </div>
