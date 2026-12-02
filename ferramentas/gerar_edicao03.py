@@ -419,6 +419,27 @@ M["ana"] = dict(
             </div>""",
 )
 
+M["novembro-azul"] = dict(
+    arquivo="noticia-novembro-azul.html", editoria="movimento", og="novembro-azul.jpg",
+    titulo="Novembro Azul: Quando a prevenção também se fala em pequenos gestos",
+    descricao="A nossa ação de conscientização levou um recado de cuidado a cada Juker.",
+    corpo=f"""            <p class="linha-fina">A nossa ação de conscientização levou um recado de cuidado a cada Juker.</p>
+
+{foto("novembro-azul.webp", "Bilhete do Novembro Azul da Juk Cattani ao lado de um bombom, sobre um notebook", "", ar="1170 / 786")}
+
+            <p>Neste Novembro Azul, a Juk Cattani escolheu um gesto simples para falar de um assunto que ainda
+              costuma ser evitado. Cada colaborador recebeu um bilhete com um bombom, lembrando a importância da
+              conscientização sobre a saúde do homem e do cuidado preventivo.</p>
+
+            <p>A ação foi organizada pela coordenação Administrativa, Financeira e de Gestão de Pessoas e dá
+              continuidade ao calendário de bem-estar iniciado com a palestra do Outubro Rosa.</p>
+
+{pull("Foi um gesto pequeno, mas que chegou a todos e abriu espaço para uma conversa que muitas vezes ainda é evitada.", "Bruna Thamires · Coordenação Administrativa, Financeira e de Gestão de Pessoas")}
+
+            <p>Segundo Bruna, para a Juk, cuidar da saúde das pessoas não se limita a uma data no calendário. A
+              ideia é estimular o ano inteiro que cada um faça seus exames e olhe para o próprio bem-estar.</p>""",
+)
+
 M["sucesso"] = dict(
     arquivo="noticia-sucesso-do-cliente.html", editoria="prova-de-bastidor", og="sucesso-do-cliente.jpg",
     titulo="Sucesso do Cliente: Relacionamento cria fluxo para acompanhar o primeiro ano do assessorado",
@@ -822,7 +843,7 @@ ASIDES = {
 
 # ordem das editorias na edição completa: (id, matérias, com aside?)
 ORDEM = [
-    ("movimento", ["ana"]),
+    ("movimento", ["ana", "novembro-azul"]),
     ("prova-de-bastidor", ["sucesso", "juk-after"]),
     ("a-juk-ouviu", ["liderancas"]),
     ("collab", ["recesso"]),
@@ -906,7 +927,7 @@ def pagina_edicao():
 
     sumario = [
         ("materia.html", "HOFTV e a decisão de ter mídia própria", "Voz do Time"),
-        ("#movimento", "Juk Cattani vence Record e Russomanno no TJSP", "Movimento Juk"),
+        ("#movimento", "Juk Cattani vence Record e Russomanno no TJSP e a ação do Novembro Azul", "Movimento Juk"),
         ("#prova-de-bastidor", "Sucesso do Cliente e o novo formato do Juk After", "Prova de Bastidor"),
         ("#a-juk-ouviu", "Juk Cattani investe em lideranças e começa 2027 com programa de formação", "A Juk Ouviu"),
         ("#collab", "Recesso com tranquilidade: plantão para as urgências dos clientes", "Collab do Mês"),
@@ -1246,6 +1267,10 @@ def pagina_capa():
              "noticia-recesso-plantao.html",
              "Entre 21 de dezembro e 3 de janeiro, boa parte do time entra em recesso, e a Juk garante "
              "atendimento ao que não pode esperar."),
+        nota("Movimento Juk", "Novembro Azul: quando a prevenção também se fala em pequenos gestos",
+             "noticia-novembro-azul.html",
+             "Cada colaborador recebeu um bilhete com um bombom, lembrando a importância do cuidado preventivo "
+             "com a saúde do homem."),
         nota("Voz do Time", "Boas-vindas a quem chegou em novembro", "noticia-boas-vindas-novembro.html",
              "Quatro novos colaboradores reforçam o Núcleo Trabalhista, a Controladoria e o RH."),
         nota("Cattaverso", "ADVM: Fim do Caos reúne cerca de 90 advogados em Alphaville",
