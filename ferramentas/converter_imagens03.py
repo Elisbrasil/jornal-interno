@@ -20,6 +20,7 @@ ORIGEM = {
     "reuniao relacionamento": ("sucesso-do-cliente-reuniao.webp", None, "foto"),
     "ranking novembro": ("ranking-elogios-novembro.webp", "elogios-de-novembro.jpg", "escuro"),
     "joao": ("joao-junior.webp", "joao-1-ano.jpg", "foto"),
+    "guilherme cecilia": ("guilherme-cecilia.webp", None, "foto"),
     "imagem (9)": ("resguardia-1.webp", "resguardia-experience.jpg", "foto"),
     "imagem (2)": ("resguardia-2.webp", None, "foto"),
     "advm": ("advm-fim-do-caos.webp", "advm-fim-do-caos.jpg", "foto"),

@@ -739,6 +739,11 @@ M["advm"] = dict(
 
 {pull("O mais marcante desses dois dias foi ouvir os depoimentos dos mentorados, retratando não só a mudança de resultado nos seus escritórios, mas a mudança de mentalidade, o fato de eles terem verdadeiramente se encontrado. Isso tem muito mais valor do que qualquer faturamento isolado. Me mostrou que a nossa tese do monopólio tem sentido, tem vida e se sustenta de pé.", "Guilherme Cattani · Sócio da Advocacia de Monopólio")}
 
+            <p>O caminho que os mentorados descreveram é o mesmo que a Juk percorreu para se tornar referência no
+              seu território. Por isso, o aprendizado também volta para dentro de casa.</p>
+
+{pull("Para o nosso ecossistema, o projeto tem um papel que vai além da mentoria. Ele nos ajuda a consolidar uma estrutura de marketing mais robusta e nos provoca a desenvolver continuamente o nosso método de gestão e operação, já que cada desafio trazido pelos mentorados volta para dentro da Juk como uma pergunta que nos obriga a revisar e aprimorar a forma como trabalhamos.", "Eduardo Matzenbacher · Diretor de Operações da Juk Cattani")}
+
             <p>Com duas edições realizadas em 2026, o evento se consolida como o lugar de quem quer construir uma
               advocacia com direção.</p>""",
 )
@@ -1250,6 +1255,9 @@ def pagina_capa():
              "Uma manhã de yoga na Praia Brava, em Itajaí, para profissionais da harmonização."),
         nota("Elogios do Mês", "Elogios de novembro", "noticia-elogios-de-novembro.html",
              "O ranking individual de menções dos clientes em novembro."),
+        nota("Cattaverso", "1 ano de João no time", "noticia-joao-1-ano.html",
+             "João Junior completou 1 ano de casa em 10 de novembro no time Lolly, a house agency que faz o "
+             "marketing do nosso ecossistema rodar."),
     ])
 
     aniv = ""
@@ -1351,11 +1359,10 @@ def pagina_capa():
         <div class="block">
           <h4>Mural</h4>
           <figure class="mural">
-            <img src="imagens/joao-junior.webp" alt="João Junior, do time Lolly" onerror="this.parentNode.style.display='none'">
-            <figcaption>1 ano de João no time.</figcaption>
+            <img src="imagens/guilherme-cecilia.webp" alt="Guilherme Cattani com a filha Cecília no colo, na Confra Juk 2026" onerror="this.parentNode.style.display='none'">
           </figure>
-          <p class="mural-texto"><b>João Junior</b> completou 1 ano de casa em 10 de novembro no time Lolly, a house
-            agency que faz o marketing do nosso ecossistema rodar. <a href="noticia-joao-1-ano.html">Leia o registro</a>.</p>
+          <p class="mural-texto">Nosso fundador com a pequena Cecília, que participou de sua primeira
+            confraternização da Juk. <a href="noticia-confra-2026.html">Veja como foi.</a></p>
         </div>
 
         <div class="block">
