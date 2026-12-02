@@ -26,6 +26,7 @@ ORIGEM = {
     "advm": ("advm-fim-do-caos.webp", "advm-fim-do-caos.jpg", "foto"),
     "advm guilherme": ("advm-guilherme.webp", None, "foto"),
     "novembro azul": ("novembro-azul.webp", "novembro-azul.jpg", "foto"),
+    "claude para dras": ("claude-para-dras.webp", "claude-para-dras.jpg", "foto"),
     "esdras": ("pessoas/esdras-morais.webp", None, "rosto"),
     "simone": ("pessoas/simone-stefanello.webp", None, "rosto"),
     "juliana": ("pessoas/juliana-meireles.webp", None, "rosto"),

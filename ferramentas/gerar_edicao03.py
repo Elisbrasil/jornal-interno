@@ -737,6 +737,24 @@ M["resguardia"] = dict(
             <p>E vem mais por aí: a segunda edição já está nos planos.</p>""",
 )
 
+M["academia"] = dict(
+    arquivo="noticia-academia-claude-para-dras.html", editoria="cattaverso", og="claude-para-dras.jpg",
+    titulo="Academia da Independência lança o 1º app de conteúdos para harmonização",
+    descricao="No workshop “Claude para Dras”, cerca de 90 doutoras saíram do zero com a gerente da própria clínica, e o encerramento trouxe o lançamento do Posta, Doutora!.",
+    corpo=f"""{foto("claude-para-dras.webp", "Notebook com a transmissão do workshop Claude para Dras, conduzido por Gaby Hakuna", "Workshop “Claude para Dras”, ao vivo e online.", ar="16 / 9")}
+
+            <p>No domingo, 22 de novembro, a Academia da Independência realizou o workshop “Claude para Dras”, um
+              dia inteiro ao vivo e online com cerca de 90 doutoras, com condução de Gaby Hakuna, social media head
+              da Lolly, a house agency que cuida de todas as marcas do ecossistema Cattani.</p>
+
+            <p>Para muitas doutoras foi o primeiro contato de verdade com a inteligência artificial, e saíram do zero
+              com a gerente da própria clínica, site publicado, atendimento e financeiro organizados.</p>
+
+            <p>No encerramento, veio a novidade: o lançamento do Posta, Doutora!, o primeiro app da Academia, que
+              entrega todos os dias uma ideia de post pronta para quem trabalha com harmonização. Fica o
+              reconhecimento a todo o time!</p>""",
+)
+
 M["advm"] = dict(
     arquivo="noticia-advm-fim-do-caos.html", editoria="cattaverso", og="advm-fim-do-caos.jpg",
     titulo="ADVM: Fim do Caos reúne cerca de 60 advogados em Alphaville",
@@ -836,6 +854,7 @@ ASIDES = {
             <ul class="lista">
               <li><b>Lolly</b> — 1 ano de João no time</li>
               <li><b>Resguardia</b> — manhã de yoga na Praia Brava</li>
+              <li><b>Academia da Independência</b> — Claude para Dras e o Posta, Doutora!</li>
               <li><b>ADVM</b> — Fim do Caos em Alphaville</li>
             </ul>
           </div>""",
@@ -850,7 +869,7 @@ ORDEM = [
     ("voz-do-time", ["novos"]),
     ("elogios", ["elogios"]),
     ("confra", ["confra"]),
-    ("cattaverso", ["joao", "resguardia", "advm"]),
+    ("cattaverso", ["joao", "resguardia", "academia", "advm"]),
 ]
 
 
@@ -934,7 +953,7 @@ def pagina_edicao():
         ("#voz-do-time", "Boas-vindas a quem chegou em novembro", "Voz do Time"),
         ("#elogios", "Elogios de novembro", "Elogios do Mês"),
         ("#confra", "Confra Juk Cattani 2026: celebração e homenagens", "Confra"),
-        ("#cattaverso", "1 ano de João, Resguardia Experience e o Fim do Caos da ADVM", "Cattaverso"),
+        ("#cattaverso", "1 ano de João, Resguardia Experience, o app da Academia e o Fim do Caos da ADVM", "Cattaverso"),
     ]
     if ANIVERSARIANTES:
         sumario.append(("#aniversariantes", "Feliz aniversário pra quem faz a Juk ser a Juk", "Aniversariantes"))
@@ -1283,6 +1302,10 @@ def pagina_capa():
         nota("Cattaverso", "1 ano de João no time", "noticia-joao-1-ano.html",
              "João Junior completou 1 ano de casa em 10 de novembro no time Lolly, a house agency que faz o "
              "marketing do nosso ecossistema rodar."),
+        nota("Cattaverso", "Academia da Independência lança o 1º app de conteúdos para harmonização",
+             "noticia-academia-claude-para-dras.html",
+             "No workshop “Claude para Dras”, cerca de 90 doutoras tiveram um dia inteiro com IA, e o "
+             "encerramento trouxe o Posta, Doutora!."),
     ])
 
     aniv = ""
