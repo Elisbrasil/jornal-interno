@@ -251,7 +251,7 @@ ANIVERSARIANTES = [
      "Nossa coordenadora de marketing, que também é jornalista e DJ. Com um café na mão e a vontade de tocar "
      "sempre por perto, resolve as divergências do dia a dia com muito bom humor. Mãe de planta e de pet, cuida "
      "de tudo com carinho, inclusive do time."),
-    ("LF", "luiz-fernando.webp", "Luiz Fernando", "29/11", "",
+    ("LF", "luiz-fernando.webp", "Luiz Fernando", "29/11", "Administrativo",
      "Treina e luta jiu-jitsu, e tem no café o combustível pra qualquer rodada. Entre prazos e uma rotina maluca, "
      "leva pro escritório o que aprendeu no tatame: calma na hora de pensar, firmeza na hora de agir e disciplina "
      "pra chegar lá."),
