@@ -28,6 +28,10 @@ ORIGEM = {
     "simone": ("pessoas/simone-stefanello.webp", None, "rosto"),
     "juliana": ("pessoas/juliana-meireles.webp", None, "rosto"),
     "karolayne": ("pessoas/karolayne-fuster.webp", None, "rosto"),
+    # aniversariantes de novembro
+    "gabriel": ("pessoas/gabriel-bellini.webp", None, "rosto"),
+    "dani": ("pessoas/dani-sisnandes.webp", None, "rosto"),
+    "luiz": ("pessoas/luiz-fernando.webp", None, "rosto"),
 }
 
 # recortes manuais (fotos de corpo inteiro): chave -> filtro ffmpeg aplicado antes de redimensionar

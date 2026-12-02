@@ -243,7 +243,19 @@ EDITORIAS = {
 }
 
 # aniversariantes de novembro: (iniciais, foto em imagens/pessoas/, nome, data, área, texto)
-ANIVERSARIANTES = []
+ANIVERSARIANTES = [
+    ("GB", "gabriel-bellini.webp", "Gabriel Bellini", "14/11", "Comercial",
+     "Fecha venda no comercial, pega onda nas horas vagas e conversa com a IA como quem troca ideia com um colega "
+     "de time. Em casa, é cercado de boa companhia: Simba, Nala e a Giovana."),
+    ("DS", "dani-sisnandes.webp", "Dani Sisnandes", "27/11", "Marketing",
+     "Nossa coordenadora de marketing, que também é jornalista e DJ. Com um café na mão e a vontade de tocar "
+     "sempre por perto, resolve as divergências do dia a dia com muito bom humor. Mãe de planta e de pet, cuida "
+     "de tudo com carinho, inclusive do time."),
+    ("LF", "luiz-fernando.webp", "Luiz Fernando", "29/11", "",
+     "Treina e luta jiu-jitsu, e tem no café o combustível pra qualquer rodada. Entre prazos e uma rotina maluca, "
+     "leva pro escritório o que aprendeu no tatame: calma na hora de pensar, firmeza na hora de agir e disciplina "
+     "pra chegar lá."),
+]
 
 NAV = [
     ("Capa", "index.html", "index.html"),
@@ -841,7 +853,7 @@ def bloco_aniversariantes():
         pessoas.append(f"""            <div class="pessoa">
               <div class="top">
                 <span class="av">{ini}<img src="imagens/pessoas/{img}" alt="" onerror="this.style.display='none'"></span>
-                <div><b>{nome}</b><span class="data">{data} · {area}</span></div>
+                <div><b>{nome}</b><span class="data">{data}{" · " + area if area else ""}</span></div>
               </div>
               <p>{texto}</p>
             </div>""")
@@ -1244,7 +1256,7 @@ def pagina_capa():
     if ANIVERSARIANTES:
         pessoas = "\n".join(
             f"""            <li><span class="av">{ini}<img src="imagens/pessoas/{img}" alt="" onerror="this.style.display='none'"></span>
-              <div>{nome} <small>{data} · {area}</small></div>
+              <div>{nome} <small>{data}{" · " + area if area else ""}</small></div>
             </li>""" for ini, img, nome, data, area, _ in ANIVERSARIANTES)
         aniv = f"""
         <div class="block">
