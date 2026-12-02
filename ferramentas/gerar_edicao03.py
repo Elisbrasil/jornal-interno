@@ -744,15 +744,20 @@ M["academia"] = dict(
     corpo=f"""{foto("claude-para-dras.webp", "Notebook com a transmissão do workshop Claude para Dras, conduzido por Gaby Hakuna", "Workshop “Claude para Dras”, ao vivo e online.", ar="16 / 9")}
 
             <p>No domingo, 22 de novembro, a Academia da Independência realizou o workshop “Claude para Dras”, um
-              dia inteiro ao vivo e online com cerca de 90 doutoras, com condução de Gaby Hakuna, social media head
-              da Lolly, a house agency que cuida de todas as marcas do ecossistema Cattani.</p>
+              dia inteiro ao vivo e online com cerca de 90 doutoras. Para muitas, foi o primeiro contato de verdade
+              com a inteligência artificial, e elas saíram do zero com a gerente da própria clínica, site publicado,
+              atendimento e financeiro organizados.</p>
 
-            <p>Para muitas doutoras foi o primeiro contato de verdade com a inteligência artificial, e saíram do zero
-              com a gerente da própria clínica, site publicado, atendimento e financeiro organizados.</p>
+            <p>No encerramento, veio a novidade: o lançamento do Posta, Doutora!, app da Academia que entrega todos
+              os dias uma ideia de post pronta para quem trabalha com harmonização.</p>
 
-            <p>No encerramento, veio a novidade: o lançamento do Posta, Doutora!, o primeiro app da Academia, que
-              entrega todos os dias uma ideia de post pronta para quem trabalha com harmonização. Fica o
-              reconhecimento a todo o time!</p>""",
+            <p>Por trás dos dois projetos está a Lolly, agência in house do ecossistema Cattani. A identidade visual
+              foi criada por Solana Marques, e a Gaby Hakuna, além de conduzir as aulas, desenvolveu o sistema do
+              app.</p>
+
+{pull("Foi um grande desafio para mim, porque o workshop durou mais de sete horas e eu nunca tinha dado aula por tanto tempo. As doutoras gostaram bastante, e isso mostra que a Juk e as marcas do ecossistema estão sempre atualizadas com as tendências. Agora a gente vai fazer com mais frequência!", "Gaby Hakuna · CEO da Lolly")}
+
+            <p>Fica o reconhecimento a todo o time!</p>""",
 )
 
 M["advm"] = dict(
