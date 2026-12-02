@@ -652,7 +652,7 @@ M["elogios"] = dict(
     arquivo="noticia-elogios-de-novembro.html", editoria="elogios", og="elogios-de-novembro.jpg",
     titulo="Elogios de novembro",
     descricao="Ranking individual de menções dos clientes em novembro.",
-    corpo=f"""{foto("ranking-elogios-novembro.webp", "Ranking individual de menções de novembro", "Pódio e ranking individual de menções em novembro.", ar="2000 / 1414")}
+    corpo=f"""{foto("ranking-elogios-novembro-v2.webp", "Ranking individual de menções de novembro", "Pódio e ranking individual de menções em novembro.", ar="2000 / 1414")}
 
             <div class="callout">
               <h4>O pódio de novembro</h4>

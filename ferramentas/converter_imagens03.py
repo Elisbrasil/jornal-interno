@@ -18,7 +18,7 @@ ORIGEM = {
     "edu": ("hoftv-eduardo.webp", "hoftv-midia-propria.jpg", "foto"),
     "img_8716": ("sucesso-do-cliente.webp", "sucesso-do-cliente.jpg", "foto"),
     "reuniao relacionamento": ("sucesso-do-cliente-reuniao.webp", None, "foto"),
-    "ranking novembro": ("ranking-elogios-novembro.webp", "elogios-de-novembro.jpg", "escuro"),
+    "ranking novembro": ("ranking-elogios-novembro-v2.webp", "elogios-de-novembro.jpg", "escuro"),
     "joao": ("joao-junior.webp", "joao-1-ano.jpg", "foto"),
     "guilherme cecilia": ("guilherme-cecilia.webp", None, "foto"),
     "imagem (9)": ("resguardia-1.webp", "resguardia-experience.jpg", "foto"),
